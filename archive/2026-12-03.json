@@ -10,9 +10,9 @@
     "chg_pct": 0.06,
     "session_date": "2026-12-03",
     "prev_session_date": "2026-12-02",
-    "quote_at": "2026-12-03T16:20-05:00",
+    "quote_at": "2026-12-03T16:39-05:00",
     "span_days": 1,
-    "volume": 3057772000,
+    "volume": 3076759000,
     "vol_ratio": 0.56,
     "spark": [
      7175.8301,
@@ -36,10 +36,10 @@
     "chg_pct": 0.34,
     "session_date": "2026-12-03",
     "prev_session_date": "2026-12-02",
-    "quote_at": "2026-12-03T16:31-05:00",
+    "quote_at": "2026-12-03T17:15-05:00",
     "span_days": 1,
-    "volume": 9792210000,
-    "vol_ratio": 0.99,
+    "volume": 9976972000,
+    "vol_ratio": 1.01,
     "spark": [
      23879.1992,
      22617.7305,
@@ -62,10 +62,10 @@
     "chg_pct": -0.2,
     "session_date": "2026-12-03",
     "prev_session_date": "2026-12-02",
-    "quote_at": "2026-12-03T16:20-05:00",
+    "quote_at": "2026-12-03T16:39-05:00",
     "span_days": 1,
-    "volume": 580441207,
-    "vol_ratio": 0.78,
+    "volume": 585967730,
+    "vol_ratio": 0.79,
     "spark": [
      49097.0586,
      48147.3281,
@@ -88,7 +88,7 @@
     "chg_pct": -0.09,
     "session_date": "2026-12-03",
     "prev_session_date": "2026-12-02",
-    "quote_at": "2026-12-03T16:04-05:00",
+    "quote_at": "2026-12-03T16:30-05:00",
     "span_days": 1,
     "volume": null,
     "vol_ratio": null,
@@ -108,18 +108,17 @@
    {
     "sym": "^VIX",
     "name": "VIX 恐慌指数",
-    "close": 18.46,
-    "prev_close": 18.38,
-    "chg": 0.08,
-    "chg_pct": 0.44,
-    "session_date": "2026-12-03",
-    "prev_session_date": "2026-12-02",
-    "quote_at": "2026-12-03T15:15-06:00",
+    "close": 20.5,
+    "prev_close": 18.46,
+    "chg": 2.04,
+    "chg_pct": 11.05,
+    "session_date": "2026-12-04",
+    "prev_session_date": "2026-12-03",
+    "quote_at": "2026-12-04T04:47-06:00",
     "span_days": 1,
     "volume": null,
     "vol_ratio": null,
     "spark": [
-     35.89,
      26.62,
      26.36,
      28.29,
@@ -128,7 +127,8 @@
      21.96,
      19.26,
      18.38,
-     18.46
+     18.46,
+     20.5
     ]
    }
   ],
@@ -188,18 +188,17 @@
    {
     "sym": "DX-Y.NYB",
     "name": "美元指数",
-    "close": 105.05,
-    "prev_close": 104.84,
-    "chg": 0.21,
-    "chg_pct": 0.2,
-    "session_date": "2026-12-03",
-    "prev_session_date": "2026-12-02",
-    "quote_at": "2026-12-03T16:21-05:00",
+    "close": 105.29,
+    "prev_close": 105.04,
+    "chg": 0.25,
+    "chg_pct": 0.24,
+    "session_date": "2026-12-04",
+    "prev_session_date": "2026-12-03",
+    "quote_at": "2026-12-04T05:52-05:00",
     "span_days": 1,
     "volume": null,
     "vol_ratio": null,
     "spark": [
-     103.9,
      103.81,
      104.32,
      103.81,
@@ -208,24 +207,24 @@
      104.39,
      104.72,
      104.84,
-     105.051
+     105.04,
+     105.287
     ]
    },
    {
     "sym": "CNY=X",
     "name": "美元兑人民币",
-    "close": 6.6595,
-    "prev_close": 6.6633,
-    "chg": -0.0038,
-    "chg_pct": -0.06,
-    "session_date": "2026-12-03",
-    "prev_session_date": "2026-12-02",
-    "quote_at": "2026-12-03T21:30+00:00",
+    "close": 6.6584,
+    "prev_close": 6.6606,
+    "chg": -0.0022,
+    "chg_pct": -0.03,
+    "session_date": "2026-12-04",
+    "prev_session_date": "2026-12-03",
+    "quote_at": "2026-12-04T11:00+00:00",
     "span_days": 1,
     "volume": null,
     "vol_ratio": null,
     "spark": [
-     6.6665,
      6.677,
      6.6643,
      6.664,
@@ -234,7 +233,8 @@
      6.664,
      6.664,
      6.6633,
-     6.6595
+     6.6606,
+     6.6584
     ]
    }
   ],
@@ -250,8 +250,8 @@
     "prev_session_date": "2026-12-02",
     "quote_at": "2026-12-03T16:00-05:00",
     "span_days": 1,
-    "volume": 8022049,
-    "vol_ratio": 0.59,
+    "volume": 8070889,
+    "vol_ratio": 0.6,
     "spark": [
      447.48,
      400.06,
@@ -277,7 +277,7 @@
     "prev_session_date": "2026-12-02",
     "quote_at": "2026-12-03T16:00-05:00",
     "span_days": 1,
-    "volume": 12803953,
+    "volume": 12832380,
     "vol_ratio": 0.76,
     "spark": [
      160.69,
@@ -303,7 +303,7 @@
     "prev_session_date": "2026-12-02",
     "quote_at": "2026-12-03T16:00-05:00",
     "span_days": 1,
-    "volume": 11293306,
+    "volume": 11296683,
     "vol_ratio": 0.91,
     "spark": [
      49.42,
@@ -329,7 +329,7 @@
     "prev_session_date": "2026-12-02",
     "quote_at": "2026-12-03T16:00-05:00",
     "span_days": 1,
-    "volume": 8215152,
+    "volume": 8227148,
     "vol_ratio": 0.88,
     "spark": [
      161.36,
@@ -355,7 +355,7 @@
     "prev_session_date": "2026-12-02",
     "quote_at": "2026-12-03T16:00-05:00",
     "span_days": 1,
-    "volume": 23017738,
+    "volume": 23091161,
     "vol_ratio": 0.95,
     "spark": [
      43.01,
@@ -381,7 +381,7 @@
     "prev_session_date": "2026-12-02",
     "quote_at": "2026-12-03T16:00-05:00",
     "span_days": 1,
-    "volume": 5924229,
+    "volume": 5924714,
     "vol_ratio": 0.76,
     "spark": [
      42.88,
@@ -407,7 +407,7 @@
     "prev_session_date": "2026-12-02",
     "quote_at": "2026-12-03T16:00-05:00",
     "span_days": 1,
-    "volume": 16081802,
+    "volume": 16133533,
     "vol_ratio": 0.75,
     "spark": [
      89.86,
@@ -433,7 +433,7 @@
     "prev_session_date": "2026-12-02",
     "quote_at": "2026-12-03T16:00-05:00",
     "span_days": 1,
-    "volume": 6228549,
+    "volume": 6233814,
     "vol_ratio": 0.64,
     "spark": [
      115.88,
@@ -459,7 +459,7 @@
     "prev_session_date": "2026-12-02",
     "quote_at": "2026-12-03T16:00-05:00",
     "span_days": 1,
-    "volume": 10796884,
+    "volume": 10798349,
     "vol_ratio": 0.82,
     "spark": [
      177.46,
@@ -485,7 +485,7 @@
     "prev_session_date": "2026-12-02",
     "quote_at": "2026-12-03T16:00-05:00",
     "span_days": 1,
-    "volume": 38545996,
+    "volume": 38596130,
     "vol_ratio": 0.94,
     "spark": [
      55.58,
@@ -511,7 +511,7 @@
     "prev_session_date": "2026-12-02",
     "quote_at": "2026-12-03T16:00-05:00",
     "span_days": 1,
-    "volume": 22353087,
+    "volume": 22375387,
     "vol_ratio": 0.64,
     "spark": [
      60.89,
@@ -537,7 +537,7 @@
     "prev_session_date": "2026-12-02",
     "quote_at": "2026-12-03T16:00-05:00",
     "span_days": 1,
-    "volume": 4182966,
+    "volume": 4184993,
     "vol_ratio": 0.59,
     "spark": [
      102.76,
@@ -563,7 +563,7 @@
     "prev_session_date": "2026-12-02",
     "quote_at": "2026-12-03T16:00-05:00",
     "span_days": 1,
-    "volume": 28733056,
+    "volume": 28745529,
     "vol_ratio": 1.0,
     "spark": [
      21.31,
@@ -584,18 +584,17 @@
    {
     "sym": "GC=F",
     "name": "COMEX 黄金",
-    "close": 3762.4,
-    "prev_close": 3679.5,
-    "chg": 82.9,
-    "chg_pct": 2.25,
-    "session_date": "2026-12-03",
-    "prev_session_date": "2026-12-02",
-    "quote_at": "2026-12-03T16:21-05:00",
+    "close": 3667.5,
+    "prev_close": 3770.9,
+    "chg": -103.4,
+    "chg_pct": -2.74,
+    "session_date": "2026-12-04",
+    "prev_session_date": "2026-12-03",
+    "quote_at": "2026-12-04T05:52-05:00",
     "span_days": 1,
-    "volume": 209237,
-    "vol_ratio": 1.07,
+    "volume": 69189,
+    "vol_ratio": 0.36,
     "spark": [
-     3685.5,
      3515.3999,
      3651.3999,
      3561.8999,
@@ -604,25 +603,25 @@
      3665.8,
      3627.7,
      3679.5,
-     3762.4
+     3770.8999,
+     3667.5
     ],
     "unit": "USD/oz"
    },
    {
     "sym": "SI=F",
     "name": "COMEX 白银",
-    "close": 46.16,
-    "prev_close": 44.24,
-    "chg": 1.92,
-    "chg_pct": 4.35,
-    "session_date": "2026-12-03",
-    "prev_session_date": "2026-12-02",
-    "quote_at": "2026-12-03T16:21-05:00",
+    "close": 43.51,
+    "prev_close": 45.93,
+    "chg": -2.42,
+    "chg_pct": -5.26,
+    "session_date": "2026-12-04",
+    "prev_session_date": "2026-12-03",
+    "quote_at": "2026-12-04T05:51-05:00",
     "span_days": 1,
-    "volume": 72860,
-    "vol_ratio": 23.87,
+    "volume": 32434,
+    "vol_ratio": 10.71,
     "spark": [
-     44.318,
      41.035,
      43.147,
      40.76,
@@ -631,25 +630,25 @@
      42.918,
      42.798,
      44.237,
-     46.16
+     45.926,
+     43.51
     ],
     "unit": "USD/oz"
    },
    {
     "sym": "HG=F",
     "name": "COMEX 铜",
-    "close": 12532.18,
-    "prev_close": 12321.64,
-    "chg": 210.54,
-    "chg_pct": 1.71,
-    "session_date": "2026-12-03",
-    "prev_session_date": "2026-12-02",
-    "quote_at": "2026-12-03T16:21-05:00",
+    "close": 12289.67,
+    "prev_close": 12385.57,
+    "chg": -95.9,
+    "chg_pct": -0.77,
+    "session_date": "2026-12-04",
+    "prev_session_date": "2026-12-03",
+    "quote_at": "2026-12-04T05:52-05:00",
     "span_days": 1,
-    "volume": 36480,
-    "vol_ratio": 14.05,
+    "volume": 18086,
+    "vol_ratio": 6.87,
     "spark": [
-     12401.0022,
      12074.7186,
      12405.4112,
      11822.2892,
@@ -658,25 +657,25 @@
      12041.6485,
      12134.2433,
      12321.6363,
-     12532.1773
+     12385.5699,
+     12289.6688
     ],
     "unit": "USD/t"
    },
    {
     "sym": "CL=F",
     "name": "WTI 原油",
-    "close": 84.25,
-    "prev_close": 86.99,
-    "chg": -2.74,
-    "chg_pct": -3.15,
-    "session_date": "2026-12-03",
-    "prev_session_date": "2026-12-02",
-    "quote_at": "2026-12-03T16:21-05:00",
+    "close": 82.54,
+    "prev_close": 84.36,
+    "chg": -1.82,
+    "chg_pct": -2.16,
+    "session_date": "2026-12-04",
+    "prev_session_date": "2026-12-03",
+    "quote_at": "2026-12-04T05:52-05:00",
     "span_days": 1,
-    "volume": 162169,
-    "vol_ratio": 0.63,
+    "volume": 46887,
+    "vol_ratio": 0.19,
     "spark": [
-     83.21,
      83.98,
      80.17,
      82.05,
@@ -685,25 +684,25 @@
      82.4,
      86.41,
      86.99,
-     84.25
+     84.36,
+     82.54
     ],
     "unit": "USD/bbl"
    },
    {
     "sym": "BZ=F",
     "name": "布伦特原油",
-    "close": 90.11,
-    "prev_close": 95.33,
-    "chg": -5.22,
-    "chg_pct": -5.48,
-    "session_date": "2026-12-03",
-    "prev_session_date": "2026-12-02",
-    "quote_at": "2026-12-03T16:19-05:00",
+    "close": 90.77,
+    "prev_close": 92.94,
+    "chg": -2.17,
+    "chg_pct": -2.33,
+    "session_date": "2026-12-04",
+    "prev_session_date": "2026-12-03",
+    "quote_at": "2026-12-04T05:51-05:00",
     "span_days": 1,
-    "volume": 20310,
-    "vol_ratio": 0.67,
+    "volume": 5160,
+    "vol_ratio": 0.18,
     "spark": [
-     91.98,
      92.57,
      89.37,
      91.4,
@@ -712,25 +711,25 @@
      95.66,
      94.79,
      95.33,
-     90.11
+     92.94,
+     90.77
     ],
     "unit": "USD/bbl"
    },
    {
     "sym": "NG=F",
     "name": "天然气",
-    "close": 3.696,
-    "prev_close": 3.552,
-    "chg": 0.144,
-    "chg_pct": 4.05,
-    "session_date": "2026-12-03",
-    "prev_session_date": "2026-12-02",
-    "quote_at": "2026-12-03T16:21-05:00",
+    "close": 3.654,
+    "prev_close": 3.659,
+    "chg": -0.005,
+    "chg_pct": -0.14,
+    "session_date": "2026-12-04",
+    "prev_session_date": "2026-12-03",
+    "quote_at": "2026-12-04T05:52-05:00",
     "span_days": 1,
-    "volume": 213095,
-    "vol_ratio": 1.13,
+    "volume": 16465,
+    "vol_ratio": 0.09,
     "spark": [
-     3.268,
      3.411,
      3.184,
      3.323,
@@ -739,7 +738,8 @@
      3.383,
      3.485,
      3.552,
-     3.696
+     3.659,
+     3.654
     ],
     "unit": "USD/MMBtu"
    }
@@ -757,8 +757,8 @@
     "prev_session_date": "2026-12-02",
     "quote_at": "2026-12-03T16:01-05:00",
     "span_days": 1,
-    "volume": 10242986,
-    "vol_ratio": 0.59,
+    "volume": 10267273,
+    "vol_ratio": 0.6,
     "spark": [
      49.12,
      45.99,
@@ -784,7 +784,7 @@
     "prev_session_date": "2026-12-02",
     "quote_at": "2026-12-03T16:00-05:00",
     "span_days": 1,
-    "volume": 2468352,
+    "volume": 2468413,
     "vol_ratio": 1.63,
     "spark": [
      141.46,
@@ -811,7 +811,7 @@
     "prev_session_date": "2026-12-02",
     "quote_at": "2026-12-03T16:00-05:00",
     "span_days": 1,
-    "volume": 2675180,
+    "volume": 2675205,
     "vol_ratio": 0.78,
     "spark": [
      51.58,
@@ -838,7 +838,7 @@
     "prev_session_date": "2026-12-02",
     "quote_at": "2026-12-03T16:00-05:00",
     "span_days": 1,
-    "volume": 2095970,
+    "volume": 2096900,
     "vol_ratio": 0.74,
     "spark": [
      74.7,
@@ -865,7 +865,7 @@
     "prev_session_date": "2026-12-02",
     "quote_at": "2026-12-03T16:00-05:00",
     "span_days": 1,
-    "volume": 2540752,
+    "volume": 2546950,
     "vol_ratio": 0.68,
     "spark": [
      68.55,
@@ -892,7 +892,7 @@
     "prev_session_date": "2026-12-02",
     "quote_at": "2026-12-03T16:00-05:00",
     "span_days": 1,
-    "volume": 21775583,
+    "volume": 21776626,
     "vol_ratio": 0.66,
     "spark": [
      9.83,
@@ -919,7 +919,7 @@
     "prev_session_date": "2026-12-02",
     "quote_at": "2026-12-03T16:00-05:00",
     "span_days": 1,
-    "volume": 3357292,
+    "volume": 3357714,
     "vol_ratio": 0.69,
     "spark": [
      35.26,
@@ -946,7 +946,7 @@
     "prev_session_date": "2026-12-02",
     "quote_at": "2026-12-03T16:00-05:00",
     "span_days": 1,
-    "volume": 5585079,
+    "volume": 5601032,
     "vol_ratio": 0.76,
     "spark": [
      36.66,
@@ -973,8 +973,8 @@
     "prev_session_date": "2026-12-02",
     "quote_at": "2026-12-03T16:00-05:00",
     "span_days": 1,
-    "volume": 6592212,
-    "vol_ratio": 0.82,
+    "volume": 6859881,
+    "vol_ratio": 0.85,
     "spark": [
      100.05,
      94.68,
@@ -1000,7 +1000,7 @@
     "prev_session_date": "2026-12-02",
     "quote_at": "2026-12-03T16:00-05:00",
     "span_days": 1,
-    "volume": 2366187,
+    "volume": 2367679,
     "vol_ratio": 0.92,
     "spark": [
      158.24,
@@ -1027,8 +1027,8 @@
     "prev_session_date": "2026-12-02",
     "quote_at": "2026-12-03T16:00-05:00",
     "span_days": 1,
-    "volume": 820184,
-    "vol_ratio": 0.8,
+    "volume": 820902,
+    "vol_ratio": 0.81,
     "spark": [
      37.21,
      36.14,
@@ -1054,7 +1054,7 @@
     "prev_session_date": "2026-12-02",
     "quote_at": "2026-12-03T16:00-05:00",
     "span_days": 1,
-    "volume": 3375899,
+    "volume": 3375950,
     "vol_ratio": 0.6,
     "spark": [
      17.28,
@@ -1081,7 +1081,7 @@
     "prev_session_date": "2026-12-02",
     "quote_at": "2026-12-03T16:00-05:00",
     "span_days": 1,
-    "volume": 1056452,
+    "volume": 1057074,
     "vol_ratio": 0.54,
     "spark": [
      23.35,
@@ -1108,8 +1108,8 @@
     "prev_session_date": "2026-12-02",
     "quote_at": "2026-12-03T16:02-05:00",
     "span_days": 1,
-    "volume": 5877440,
-    "vol_ratio": 0.43,
+    "volume": 7067164,
+    "vol_ratio": 0.51,
     "spark": [
      83.31,
      81.08,
@@ -1135,8 +1135,8 @@
     "prev_session_date": "2026-12-02",
     "quote_at": "2026-12-03T16:00-05:00",
     "span_days": 1,
-    "volume": 5166730,
-    "vol_ratio": 0.57,
+    "volume": 5918023,
+    "vol_ratio": 0.66,
     "spark": [
      86.0,
      83.68,
@@ -1162,7 +1162,7 @@
     "prev_session_date": "2026-12-02",
     "quote_at": "2026-12-03T16:00-05:00",
     "span_days": 1,
-    "volume": 260536421,
+    "volume": 262985282,
     "vol_ratio": 0.7,
     "spark": [
      145.98,
@@ -1189,8 +1189,8 @@
     "prev_session_date": "2026-12-02",
     "quote_at": "2026-12-03T16:00-05:00",
     "span_days": 1,
-    "volume": 27890671,
-    "vol_ratio": 0.6,
+    "volume": 28065434,
+    "vol_ratio": 0.61,
     "spark": [
      489.19,
      424.39,
@@ -1216,8 +1216,8 @@
     "prev_session_date": "2026-12-02",
     "quote_at": "2026-12-03T16:00-05:00",
     "span_days": 1,
-    "volume": 99854748,
-    "vol_ratio": 0.75,
+    "volume": 100480231,
+    "vol_ratio": 0.76,
     "spark": [
      55.72,
      51.28,
@@ -1243,8 +1243,8 @@
     "prev_session_date": "2026-12-02",
     "quote_at": "2026-12-03T16:00-05:00",
     "span_days": 1,
-    "volume": 33971641,
-    "vol_ratio": 0.88,
+    "volume": 34335031,
+    "vol_ratio": 0.89,
     "spark": [
      690.44,
      594.51,
@@ -1270,8 +1270,8 @@
     "prev_session_date": "2026-12-02",
     "quote_at": "2026-12-03T16:00-05:00",
     "span_days": 1,
-    "volume": 15484647,
-    "vol_ratio": 0.47,
+    "volume": 15572576,
+    "vol_ratio": 0.48,
     "spark": [
      346.65,
      304.41,
@@ -1297,7 +1297,7 @@
     "prev_session_date": "2026-12-02",
     "quote_at": "2026-12-03T16:00-05:00",
     "span_days": 1,
-    "volume": 9517244,
+    "volume": 9544667,
     "vol_ratio": 0.5,
     "spark": [
      352.09,
@@ -1324,7 +1324,7 @@
     "prev_session_date": "2026-12-02",
     "quote_at": "2026-12-03T16:00-05:00",
     "span_days": 1,
-    "volume": 35691316,
+    "volume": 35805767,
     "vol_ratio": 1.06,
     "spark": [
      138.47,
@@ -1351,8 +1351,8 @@
     "prev_session_date": "2026-12-02",
     "quote_at": "2026-12-03T16:00-05:00",
     "span_days": 1,
-    "volume": 8158263,
-    "vol_ratio": 1.28,
+    "volume": 8196144,
+    "vol_ratio": 1.29,
     "spark": [
      177.17,
      152.2,
@@ -1378,8 +1378,8 @@
     "prev_session_date": "2026-12-02",
     "quote_at": "2026-12-03T16:00-05:00",
     "span_days": 1,
-    "volume": 4026765,
-    "vol_ratio": 0.75,
+    "volume": 4115080,
+    "vol_ratio": 0.77,
     "spark": [
      535.15,
      460.54,
@@ -1405,8 +1405,8 @@
     "prev_session_date": "2026-12-02",
     "quote_at": "2026-12-03T16:00-05:00",
     "span_days": 1,
-    "volume": 5788873,
-    "vol_ratio": 0.53,
+    "volume": 5809476,
+    "vol_ratio": 0.54,
     "spark": [
      214.94,
      187.22,
@@ -1432,7 +1432,7 @@
     "prev_session_date": "2026-12-02",
     "quote_at": "2026-12-03T16:00-05:00",
     "span_days": 1,
-    "volume": 11329053,
+    "volume": 11382728,
     "vol_ratio": 1.21,
     "spark": [
      117.76,
@@ -1459,8 +1459,8 @@
     "prev_session_date": "2026-12-02",
     "quote_at": "2026-12-03T16:00-05:00",
     "span_days": 1,
-    "volume": 9288672,
-    "vol_ratio": 0.97,
+    "volume": 9348810,
+    "vol_ratio": 0.98,
     "spark": [
      189.59,
      167.62,
@@ -1486,8 +1486,8 @@
     "prev_session_date": "2026-12-02",
     "quote_at": "2026-12-03T16:00-05:00",
     "span_days": 1,
-    "volume": 4381567,
-    "vol_ratio": 0.56,
+    "volume": 4387638,
+    "vol_ratio": 0.57,
     "spark": [
      184.99,
      166.24,
@@ -1513,7 +1513,7 @@
     "prev_session_date": "2026-12-02",
     "quote_at": "2026-12-03T16:00-05:00",
     "span_days": 1,
-    "volume": 35971243,
+    "volume": 36099196,
     "vol_ratio": 0.77,
     "spark": [
      23.84,
@@ -1540,8 +1540,8 @@
     "prev_session_date": "2026-12-02",
     "quote_at": "2026-12-03T16:00-05:00",
     "span_days": 1,
-    "volume": 46463321,
-    "vol_ratio": 0.63,
+    "volume": 46717783,
+    "vol_ratio": 0.64,
     "spark": [
      44.91,
      39.51,
@@ -1564,7 +1564,7 @@
      "close": 308.25,
      "chg_pct": 18.71,
      "market_cap": 45565583360,
-     "volume": 5833097
+     "volume": 5834839
     },
     {
      "sym": "FFIV",
@@ -1572,7 +1572,7 @@
      "close": 391.9,
      "chg_pct": 18.14,
      "market_cap": 22313252864,
-     "volume": 2847253
+     "volume": 2850316
     },
     {
      "sym": "LSCC",
@@ -1580,7 +1580,7 @@
      "close": 143.97,
      "chg_pct": 18.09,
      "market_cap": 20476233728,
-     "volume": 11125146
+     "volume": 11126676
     },
     {
      "sym": "RBRK",
@@ -1588,7 +1588,7 @@
      "close": 118.74,
      "chg_pct": 16.4,
      "market_cap": 24440082432,
-     "volume": 6974699
+     "volume": 6986898
     },
     {
      "sym": "ZS",
@@ -1596,7 +1596,7 @@
      "close": 302.75,
      "chg_pct": 14.27,
      "market_cap": 49689878528,
-     "volume": 6910749
+     "volume": 6930768
     },
     {
      "sym": "PANW",
@@ -1604,7 +1604,7 @@
      "close": 461.91,
      "chg_pct": 14.17,
      "market_cap": 379228127232,
-     "volume": 19425857
+     "volume": 19994500
     },
     {
      "sym": "CRWD",
@@ -1612,7 +1612,7 @@
      "close": 271.62,
      "chg_pct": 13.53,
      "market_cap": 279930634240,
-     "volume": 22107290
+     "volume": 22982907
     },
     {
      "sym": "NET",
@@ -1620,7 +1620,7 @@
      "close": 373.65,
      "chg_pct": 13.23,
      "market_cap": 133913264128,
-     "volume": 9863522
+     "volume": 9904817
     }
    ],
    "down": [
@@ -1630,7 +1630,7 @@
      "close": 71.54,
      "chg_pct": -15.92,
      "market_cap": 26680907776,
-     "volume": 17377458
+     "volume": 17611175
     },
     {
      "sym": "MSTR",
@@ -1638,7 +1638,7 @@
      "close": 70.96,
      "chg_pct": -15.49,
      "market_cap": 30208593920,
-     "volume": 93405507
+     "volume": 94753225
     },
     {
      "sym": "COIN",
@@ -1646,7 +1646,7 @@
      "close": 97.38,
      "chg_pct": -9.92,
      "market_cap": 25782661120,
-     "volume": 24543856
+     "volume": 24885690
     },
     {
      "sym": "CPRT",
@@ -1654,7 +1654,7 @@
      "close": 27.77,
      "chg_pct": -6.37,
      "market_cap": 25725517824,
-     "volume": 14962485
+     "volume": 14964396
     },
     {
      "sym": "NTRA",
@@ -1662,7 +1662,7 @@
      "close": 304.78,
      "chg_pct": -6.07,
      "market_cap": 44194480128,
-     "volume": 1956205
+     "volume": 1956925
     },
     {
      "sym": "EC",
@@ -1670,7 +1670,7 @@
      "close": 12.94,
      "chg_pct": -5.34,
      "market_cap": 26602500096,
-     "volume": 1919784
+     "volume": 1919983
     },
     {
      "sym": "APP",
@@ -1678,7 +1678,7 @@
      "close": 400.83,
      "chg_pct": -5.1,
      "market_cap": 132803821568,
-     "volume": 4133433
+     "volume": 4154324
     },
     {
      "sym": "SNOW",
@@ -1686,7 +1686,7 @@
      "close": 283.61,
      "chg_pct": -5.07,
      "market_cap": 100057604096,
-     "volume": 16899528
+     "volume": 16937018
     }
    ]
   },
@@ -1694,18 +1694,17 @@
    "comex": {
     "sym": "HG=F",
     "name": "COMEX 铜",
-    "close": 12532.18,
-    "prev_close": 12321.64,
-    "chg": 210.54,
-    "chg_pct": 1.71,
-    "session_date": "2026-12-03",
-    "prev_session_date": "2026-12-02",
-    "quote_at": "2026-12-03T16:21-05:00",
+    "close": 12289.67,
+    "prev_close": 12385.57,
+    "chg": -95.9,
+    "chg_pct": -0.77,
+    "session_date": "2026-12-04",
+    "prev_session_date": "2026-12-03",
+    "quote_at": "2026-12-04T05:52-05:00",
     "span_days": 1,
-    "volume": 36480,
-    "vol_ratio": 14.05,
+    "volume": 18086,
+    "vol_ratio": 6.87,
     "spark": [
-     12401.0022,
      12074.7186,
      12405.4112,
      11822.2892,
@@ -1714,7 +1713,8 @@
      12041.6485,
      12134.2433,
      12321.6363,
-     12532.1773
+     12385.5699,
+     12289.6688
     ],
     "unit": "USD/t"
    },
@@ -1732,8 +1732,8 @@
      "prev_session_date": "2026-12-02",
      "quote_at": "2026-12-03T16:01-05:00",
      "span_days": 1,
-     "volume": 10242986,
-     "vol_ratio": 0.59,
+     "volume": 10267273,
+     "vol_ratio": 0.6,
      "spark": [
       49.12,
       45.99,
@@ -1759,7 +1759,7 @@
      "prev_session_date": "2026-12-02",
      "quote_at": "2026-12-03T16:00-05:00",
      "span_days": 1,
-     "volume": 2468352,
+     "volume": 2468413,
      "vol_ratio": 1.63,
      "spark": [
       141.46,
@@ -1786,7 +1786,7 @@
      "prev_session_date": "2026-12-02",
      "quote_at": "2026-12-03T16:00-05:00",
      "span_days": 1,
-     "volume": 2675180,
+     "volume": 2675205,
      "vol_ratio": 0.78,
      "spark": [
       51.58,
@@ -1813,7 +1813,7 @@
      "prev_session_date": "2026-12-02",
      "quote_at": "2026-12-03T16:00-05:00",
      "span_days": 1,
-     "volume": 3375899,
+     "volume": 3375950,
      "vol_ratio": 0.6,
      "spark": [
       17.28,
@@ -1840,7 +1840,7 @@
      "prev_session_date": "2026-12-02",
      "quote_at": "2026-12-03T16:00-05:00",
      "span_days": 1,
-     "volume": 1056452,
+     "volume": 1057074,
      "vol_ratio": 0.54,
      "spark": [
       23.35,
@@ -1858,77 +1858,67 @@
    ]
   },
   "meta": {
-   "generated_at": "2026-12-03T21:31:52+00:00",
+   "generated_at": "2026-12-04T11:02:11+00:00",
    "session_date": "2026-12-03"
   }
  },
  "news": {
   "AI": [
    {
-    "title": "美国封锁英伟达芯片，中国AI雄心受挫",
-    "summary": "美国对华高端AI芯片的持续封锁，导致中国AI产业发展面临技术获取和算力扩容的阻碍。",
+    "title": "美银：电气化需求支撑铜价",
+    "summary": "美银预计到2030年数据中心铜需求达60万吨，认为电网与工业电气化需求将抵消AI支出放缓带来的担忧。",
+    "category": "需求",
+    "direction": "利多",
+    "importance": 5,
+    "source": "SHMET铜快讯",
+    "url": "https://www.shmet.com/newsFlash/newsFlash.html",
+    "published": "2026-12-04T07:47+08:00"
+   },
+   {
+    "title": "AI资本开支占美国GDP增长的一半",
+    "summary": "分析指出2027年AI资本开支面临融资挑战，提示了行业景气度可能面临的资金约束风险。",
+    "category": "需求",
+    "direction": "中性",
+    "importance": 4,
+    "source": "GN-美国经济数据",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9jS3EwM21kSjZQdmw3QW5ObGlhNnZGQzN5NGtoYU1HTHg2SEt3ZmtFblczZEF0cW1oYkQ1OFZucExUb3dKX1BEWmJod2o3Q3dMZWNoemJ3QzlvZjQ?oc=5",
+    "published": "2026-12-03T20:08+08:00"
+   },
+   {
+    "title": "黄仁勋确认英伟达与中国有非公开协议",
+    "summary": "黄仁勋在听证会上确认英伟达与中国存在非公开的业务安排，引发监管关注。",
+    "category": "公司项目",
+    "direction": "利空",
+    "importance": 4,
+    "source": "GN-AI芯片",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSWFaOTc1Q1VXWUpxam1iVFZvbE8teGtRVzhZdEZpTWZ3N0RfcXJSRVRrYWZwUnJJT1dsYXJKb1hFREMyTWdlLWNGSlJhc2lhMkJacXlsNkd5alNwMktMM1Y0UHB0ZmdDOWQydkxBRGw2ZjJSVjZ1TngwUHFhc2FnYVFIemxJOU5QWW1WeFI3c0FzXzhhaUdQWU5Vc2k1NzA?oc=5",
+    "published": "2026-12-04T09:28+08:00"
+   },
+   {
+    "title": "美议员指控英伟达CEO叛国",
+    "summary": "两党议员在听证会上对英伟达CEO提出严厉指控，要求升级对华技术冲突。",
     "category": "宏观政策",
     "direction": "利空",
     "importance": 4,
-    "source": "GN-半导体",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPb0ZRZDFRanlnTTQ4aUxqb3FuT2EtZ1RHMXNWU29uZnJKNDJqTWE4U2IzSlFNbm16c0U1VXBCUVlyS2NURUc5bTJod2h0aGlWd0VnMnItLXlMTmFqcjhJT1ptZFZ6d2FtSUZ3eWZSZmU4Q0Qzb0lQNXFZRWUyTVNxTW0tc205Z1By?oc=5",
-    "published": "2026-12-03T16:30+08:00"
+    "source": "GN-AI芯片",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5RS01jVG1qMmZpV1c1SkxhVTlrUUNVZVlfRTFyV0pWcG85WnBHM2lfc0NsR1VTMTI5QTFlTnp5SEJBeDdUM0NUZjRORk4tejBuLTNYVEVKNkJJa2diQVl2NlJoMXZfeU94?oc=5",
+    "published": "2026-12-04T12:20+08:00"
    },
    {
-    "title": "马来西亚强制执行美国先进芯片出口管制",
-    "summary": "马来西亚宣布对先进数据中心芯片实施与美国一致的出口管制政策，进一步收紧AI芯片供应链。",
+    "title": "美出口管制与大选增加数据中心不确定性",
+    "summary": "TrendForce指出，更严格的出口管制和中期选举结果增加了数据中心建设的不确定性，拖累AI供应链增长。",
     "category": "宏观政策",
     "direction": "利空",
     "importance": 4,
     "source": "GN-关税与贸易",
-    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQYlRNQU1MMkhQUlpyeEtmNnpzbHdwYk9FQmdYZDY4QVR2MVVESU9mMG1ZMkxrUzNKQTlDX3pFaTgxLWlmeHlpc0J2RzBLeW5jSnRTam9wY2c3dWNuVG9fY2I2RldrSHM1SFd3NzFKWVJaWndUd0txRmZhbzlNSm9FRkxTLTJPSXFfYmExaVNXN3lod3ktQjBGNlNIQmR0RzNiUVhIaWoxNjloYTE3bTZoWW1kb3hXN0xmeC03N29NMmZGSlA0ajJYZFh6elctTkFYdHEyS0N0MmVxLXR6N0ZzNDZHUXFKcTkyZGk0Q1B30gHzAUFVX3lxTE1ZcnRjRU5NOVc0VGw4ZmxGT05oZXh5RGdrYWxuQ3d1c2dMc0hiWG9WRlM3c0pmY29kbDcyYXhxQnNrWHJwYUNpLVc4U0c0ZWozcndkMHp2MUhRZnNwOHM5VEZIUG9YUThBcWR2dkc0TWdHZTBGVXp3QTJtbVVxRGd4NGtHbDFQZ0ZTVXVGQW1JYlh5NGg2Z18tWWtHZV9FV1Bubm9XV21UU3VuSEFfS2VCY3QxZ1VSbWFyY2RPMGhjTGx3UVpKWDc5V2djSTBraDZ0SWg5TnBkT2JMTnVvTUtDWEM2OWRuSHdIZnBRWlBIaHdFWQ?oc=5",
-    "published": "2026-12-03T20:16+08:00"
-   },
-   {
-    "title": "瑞典因电力需求过大暂停电网审批",
-    "summary": "瑞典因数据中心电力需求激增，暂停了大型用电户的电网接入审批，反映电力瓶颈。",
-    "category": "需求",
-    "direction": "利空",
-    "importance": 4,
-    "source": "GN-AI资本开支",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBMTFhzd3dTUHJ1NlNuSWI5RW1lR3BDNHlVejJaa3RUdDRuQkVzNXZFNTVjdERwWWc5Y3FZTFg5ZEx5LWRwQmRNUDE1MDl4YUd6ZzRTeVk5Mkd0X3JpdFoxb0NkRmtmNDJxR1dHYnpGeHZuTUU1SEZzSHdQZnB3aHM?oc=5",
-    "published": "2026-12-03T21:24+08:00"
-   },
-   {
-    "title": "Apollo：AI资本开支增速已过峰值",
-    "summary": "Apollo机构观点认为AI资本开支增长最快的阶段已经过去，可能影响市场对铜等上游需求的预期。",
-    "category": "需求",
-    "direction": "利空",
-    "importance": 4,
-    "source": "GN-AI资本开支",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRlFGeHhscTdHZm5obGdZckxoWVlpNm04a2R3dnpCVGFZanhxTnJTd2l5MXJiTjlwWEtRM3psNXBnbTh2V3BJY214MlBaQVdvSDVJWHQ0VHlFWlNnWXhkQXlPaEVJNUNxQnlCOEsxYUVROEFQSTF2X0h3QmZXRkI3VmlUWS0yTWZsQ1pJVGt2Vjh2eTRaLVVyQTgyQzZXaHlMS0RqOEFFa0VnZUp4eXhESA?oc=5",
-    "published": "2026-12-03T22:02+08:00"
-   },
-   {
-    "title": "ERock获486MW电力供应协议",
-    "summary": "ERock为德克萨斯州新数据中心签署了486MW的电力供应协议，直接利好电力基础设施需求。",
-    "category": "公司项目",
-    "direction": "利多",
-    "importance": 4,
-    "source": "GN-AI资本开支",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOVR5em5nQnIybWJXRzByMFJxWWdCTVVLS0tqTjRzV2VUdnZDZTc5TlVHWlBZMlFLSG82aGlxQUMzVy1HOU1aYnlqbW0yc0ZCUDJvSXB1T3lwVkRHM2ZDd3V2WHpfUkhiZjlMenNuRWluTTgxb2NRQzU0QzkwdFRRMHhVUmdnNGlCMmlQNGdaRmVLcGlQMEtHSHJiVEdqSVVEQ1RVSy02NA?oc=5",
-    "published": "2026-12-04T03:21+08:00"
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBZdmhjLWtxOUZiNUVkWDdXYlZ0UXhCRWhlb0Y1NU9DSmk2SFdsQXViZlhnMTREREJpTHRiMEtZdGlKUlFyaFpYLU9zb2N6VnR2MGUyQU9DZEYydDVLNXd2MHpwSE5RdlNhYWwzVG1EekY?oc=5",
+    "published": "2026-12-04T15:27+08:00"
    }
   ],
   "铝": [
    {
-    "title": "印尼10月铝出口激增31%",
-    "summary": "印尼新冶炼厂投产带动出口增长，全球铝供应边际增加。",
-    "category": "供应",
-    "direction": "利空",
-    "importance": 4,
-    "source": "GN-铝供应",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOX2hVaHRCNWlMejUwR1hrU3BkZmxUbUt0THVZa2lhMjIweGNqSE9SZS1WY28yZWpCMjlta0ZMZlAybDZpSVhBc2FZSUxSaGpNT25uUWlBRFRPSUNYekdCcFNEMEc5bkNlNGEweWFmdTRKT2c3RGlObHhxMTNWWE9kSmF6UkU0MVRFcWpCUnZKWHZuZTY5emgtdUxReThlWGY0THRfdnNNeklTRF9ZckFpLUllN2gwdHVITmo3NnhTTGdEY183UGdjaXhnV2NVN0U?oc=5",
-    "published": "2026-12-03T16:30+08:00"
-   },
-   {
-    "title": "中国电解铝社会库存周度增加",
-    "summary": "截至12月3日，电解铝社会库存为38.1万吨，较11月30日增加0.8万吨。",
+    "title": "国内电解铝社会库存增加0.8万吨",
+    "summary": "截至12月3日，国内主要市场电解铝社会库存为38.1万吨，较11月30日增加0.8万吨。",
     "category": "库存",
     "direction": "利空",
     "importance": 4,
@@ -1938,7 +1928,7 @@
    },
    {
     "title": "美元指数升至21个月高位",
-    "summary": "加息预期增强推升美元，对以美元计价的金属价格构成压制。",
+    "summary": "加息预期增强推动美元指数走强，对以美元计价的铝价构成压力。",
     "category": "宏观政策",
     "direction": "利空",
     "importance": 4,
@@ -1947,8 +1937,8 @@
     "published": "2026-12-03T23:53+08:00"
    },
    {
-    "title": "欧盟拟于2027年5月限制铝废料出口",
-    "summary": "欧盟计划限制铝废料出口，长期看将减少全球再生铝原料供应，利多铝价。",
+    "title": "欧盟2027年5月起限制铝废料出口",
+    "summary": "欧盟计划从2027年5月起限制铝废料出口，可能影响全球再生铝供应流向。",
     "category": "宏观政策",
     "direction": "利多",
     "importance": 4,
@@ -1957,149 +1947,169 @@
     "published": "2026-12-04T02:50+08:00"
    },
    {
-    "title": "中国11月烧碱价格下跌6.06%",
-    "summary": "烧碱价格下跌反映氧化铝需求疲软，侧面印证氧化铝生产成本压力减轻。",
-    "category": "供应",
+    "title": "铝价低位震荡，下游消费不兴",
+    "summary": "现货铝锭升水大幅滑落，下游除刚需外采购意愿偏低。",
+    "category": "需求",
     "direction": "利空",
-    "importance": 3,
-    "source": "GN-铝供应",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRzVHNkoydzcyWFRfNlNqdnVRVXVwV3BYallER0Y3ZjBvek9hZk5KTVZ3eU42bU9HVTNMTVQ4MWU4MzFacEpycnlZT3V5MFJYS3NxRTE4NFFOT0U5NTRldURDU2txeUdBdHZMVHR1T19pRnE4RWI1ZDRKSFdjRjcxeGhzY212dk81b1hwZ0JEaE9WNFg1NkNzb2I4dGFqaV9OTEc4R3VUcmItUW0wa3Q5NWx0X21MTWowaHc?oc=5",
-    "published": "2026-12-03T16:45+08:00"
+    "importance": 4,
+    "source": "SHMET铝快讯",
+    "url": "https://www.shmet.com/newsFlash/newsFlash.html",
+    "published": "2026-12-04T12:27+08:00"
+   },
+   {
+    "title": "沪铝主力收盘下跌1.29%",
+    "summary": "12月4日沪铝主力合约收盘报20975元/吨，下跌275元/吨。",
+    "category": "价格交易",
+    "direction": "利空",
+    "importance": 4,
+    "source": "SHMET铜快讯",
+    "url": "https://www.shmet.com/newsFlash/newsFlash.html",
+    "published": "2026-12-04T15:01+08:00"
    }
   ],
   "铜": [
    {
-    "title": "必和必拓批准87亿美元铜矿项目",
-    "summary": "Lundin与必和必拓正式批准阿根廷大型铜矿项目，长期利好铜矿供应预期。",
+    "title": "国内电解铜库存周度去库",
+    "summary": "12月3日国内电解铜库存为5.87万吨，较上周减少0.83万吨，延续去库趋势。",
+    "category": "库存",
+    "direction": "利多",
+    "importance": 4,
+    "source": "SHMET铝快讯",
+    "url": "https://www.shmet.com/newsFlash/newsFlash.html",
+    "published": "2026-12-03T20:39+08:00"
+   },
+   {
+    "title": "BHP投资43亿美元开发铜矿",
+    "summary": "BHP承诺投入43亿美元用于Vicuña铜矿项目的第一阶段开发。",
     "category": "供应",
     "direction": "利多",
     "importance": 4,
     "source": "GN-铜矿供应",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaWlRSElycmtkNEQtQ2pSbldtUzh5T0FiS0pQdm1MLXppVndlTDlfcWZsLU95Ml9PZXlBZ015UkFWZlR3WUxUQjRyNDdCV1BaX0dlTHl2WGxJYWVzMjJxR2VyY0lISjlYVXpCTjBMcWRucVpIR05hYWhHWmJRaURfaQ?oc=5",
-    "published": "2026-12-03T19:44+08:00"
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMHlQNHJrR1dzUWZ1Y3F3SnhMV1NNZzNta29QM2lIenl0ckhWVWhBZWpIUERmUGFCc2plN0FYcXBjSzNKdjRjMGpRekw3WmRJS1NFWWV0X01EeUpPam44Q1ZIWGZzZklKMXR1YTF3LVpONXhxeTAzZ3o5MkhOX3dQblhxWnhobkx6N1Z2MHBLal96cnZ4VlVRd1I0VW1MN2hQVnhZ?oc=5",
+    "published": "2026-12-04T03:45+08:00"
    },
    {
-    "title": "LME铜注销仓单数据",
-    "summary": "LME铜注销仓单为41475吨，注册仓单306050吨。",
-    "category": "库存",
-    "direction": "中性",
-    "importance": 3,
-    "source": "SHMET铜快讯",
-    "url": "https://www.shmet.com/newsFlash/newsFlash.html",
-    "published": "2026-12-03T17:15+08:00"
-   },
-   {
-    "title": "LME铜库存减少4850吨",
-    "summary": "LME铜库存降至347525吨，单日降幅明显。",
-    "category": "库存",
-    "direction": "利多",
-    "importance": 3,
-    "source": "SHMET铜快讯",
-    "url": "https://www.shmet.com/newsFlash/newsFlash.html",
-    "published": "2026-12-03T17:15+08:00"
-   },
-   {
-    "title": "Highland Valley铜矿罢工谈判",
-    "summary": "Highland Valley铜矿罢工谈判重启，劳资双方持谨慎乐观态度，关注后续复产进展。",
+    "title": "法院维持对Pebble铜金矿的否决",
+    "summary": "美国联邦法院维持环保署对Pebble铜金矿的否决，该项目被视为北美最大的潜在铜金钼资源之一。",
     "category": "供应",
+    "direction": "利空",
+    "importance": 4,
+    "source": "SHMET铜快讯",
+    "url": "https://www.shmet.com/newsFlash/newsFlash.html",
+    "published": "2026-12-04T08:22+08:00"
+   },
+   {
+    "title": "上期所铜库存周度下降15.43%",
+    "summary": "本周上期所铜库存减少5474吨至30003吨，降幅显著。",
+    "category": "库存",
     "direction": "利多",
-    "importance": 3,
-    "source": "GN-铜矿供应",
-    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSXNad0VYUUNVRTJQQ2ZkaDNrRGFFQk9aSnh0Ty1WVnp0ZjVhcnRpQ0s0ZkhYRmtjbG04MTlqclpVTmx4Qm1YcEpKb3hnYkxlcTdiM0ZCTnpRUTBoeEtEYlNXX1JUc2J6ZnNxOHZ1cUtWNkFqRFJGYURINFd3cVp6U3NUVFNySnFLbG83c3h6OFl5Q1g0VlNDQVVGX2FOMkJRSk41eDB5T3VnbzlhelB1Q2JOZzJQYkVVTlAwY2IwMDh3a3BHS01BN1dteFlzUUhvX25WTDFWZUpyenBMcmc?oc=5",
-    "published": "2026-12-03T19:00+08:00"
+    "importance": 4,
+    "source": "SHMET铜快讯",
+    "url": "https://www.shmet.com/newsFlash/newsFlash.html",
+    "published": "2026-12-04T17:26+08:00"
+   },
+   {
+    "title": "俄罗斯对铜等矿企开征暴利税",
+    "summary": "俄罗斯通过法案，对铜等矿企征收30%的超额收入税，2027年1月生效，可能增加矿企成本。",
+    "category": "宏观政策",
+    "direction": "利空",
+    "importance": 4,
+    "source": "SHMET铜快讯",
+    "url": "https://www.shmet.com/newsFlash/newsFlash.html",
+    "published": "2026-12-04T17:48+08:00"
    }
   ],
   "宏观": [
    {
-    "title": "美国初请失业金人数降至57年新低",
-    "summary": "美国周度初请失业金人数降至18.1万人，创57年新低，显示就业市场极度强劲，可能影响美联储决策。",
+    "title": "11月非农就业数据前瞻",
+    "summary": "市场预期11月非农就业人数降至8.6万人，失业率维持在4.1%。",
+    "category": "经济数据",
+    "direction": "中性",
+    "importance": 5,
+    "source": "GN-美联储与利率",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVHZFLWljZ1RUVU1KTW1VVDlnaUJObTR0VWlqU3RWVzhwNUkwd25UNDNWVDBlVFpsTVdZbmQ2QUttRks5WVY0MFAxRkF0Zzd3U3B3LWhqYUxTMEFnM0QwZHdxRXIxaUJuWDRRaVdPbWFrY1RLbURHQmRyQ1dmMWFVVGtPRzlUV2FyWTN3VUZVZ1RPdkFvWElpRXF5N3hCQWU5c2FZ?oc=5",
+    "published": "2026-12-04T09:02+08:00"
+   },
+   {
+    "title": "ISM服务业PMI超预期，美元测试年内高点",
+    "summary": "美国ISM服务业PMI数据好于预期，支撑美元汇率测试年内高位。",
     "category": "经济数据",
     "direction": "利空",
     "importance": 5,
     "source": "GN-美国经济数据",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRjVIQ05Ha0xfSTZBVlFvMGI5WTFwZ3JsT1lUZkpDRWphdXBKWWNGcFBONWxiRTZKNExoSmhYaGtjcTdobWdHY1ZqVFVhMW11b2JneWhXQzlkU0M1NFcxRDRuVW1RaHY2b0J4YkFpRW14TnNMNXY2eDhwNnBxTy0yWWpkS3ZDRjAxMkROUVRuUTZEeVRIYTZwNGZOU2pQblBRVUM4YmdWMzA5SkQ5WDJuSmJXLWtDWnM?oc=5",
-    "published": "2026-12-04T02:32+08:00"
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOc0FjWFpGcnc5c1N1NWFrS29WSmJhaDBFcTRlNGZGb0FEOUVSTUR5cnRqMDd1UlJfRUhrVlliWW1zeEE4bHlQMVNfYTVTdE9fS3VTWElpMVY5SjRHMUtQTzdyb1JGdEpDSDhzWXhIb05raEtFMF92VDNZd2UyTkQ5MWpZaURLSEloRzlzRTlhWdIBlAFBVV95cUxQWkRVeUVjSEV3QUtVMzloSUdaWTNPR0pLT3BDczhYMkxIN19kSkxKaGdVaXNDM0xFMFVQRTNtMks5dzN5NWxGSHR0WnRsTXpCMUVXQUZPRVJ3Q3kxQVFocDVCMl9SbHJ2aTJWa20wOWVCWFZsOElGaFdoSU1hZ2o1dVZFU0tQRVd3U0xrSTRSdzdxYW1r?oc=5",
+    "published": "2026-12-04T12:14+08:00"
    },
    {
-    "title": "欧洲央行12月加息预期升温",
-    "summary": "尽管欧元区通胀率放缓至3.7%，市场仍预期欧洲央行将在12月进行加息。",
+    "title": "印度央行意外大幅加息并释放鹰派信号",
+    "summary": "印度央行周五宣布超预期的加息幅度，并暗示为对抗通胀将继续加息。",
+    "category": "货币政策",
+    "direction": "利空",
+    "importance": 5,
+    "source": "彭博-Economics",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-04/india-s-rbi-delivers-bigger-than-forecast-half-point-hike",
+    "published": "2026-12-04T12:34+08:00"
+   },
+   {
+    "title": "欧央行官员暗示12月加息",
+    "summary": "欧元区通胀维持在3.7%，欧央行管理委员会成员表示12月加息已成定局。",
     "category": "货币政策",
     "direction": "利空",
     "importance": 4,
     "source": "GN-央行与全球",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaHJvangtYzZHeC1Ock1EZWxtLTZPcktvYmhoYUdKS0ZJUFdxaUJ6d3I2a3RaWXNxMjM3czJaeThpRmZtY1dJeUNlMm9ZZGZ4aWRaSFRwRTVvbjJxNWFFWXpsSHJZT3NQZXJoYkVuS293Z1ZrWjFOb1ZEQXNwQnVyUTU4S3M?oc=5",
-    "published": "2026-12-03T22:32+08:00"
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4wSl9LS3dOY0NiNTVUNmNiUzlhdEdDV0szZjNLMVlsT29kSGtnWDEwUEJGcTRCR1NnSG93YzdGWDNhN1NoS1l1eXB1UU53OXlZbEFlMmdzUktxdGlKaHNiNWNmX2d1UDVWV3g4MnNnUEdrVE9zSmc?oc=5",
+    "published": "2026-12-04T10:05+08:00"
    },
    {
-    "title": "12月9日美联储加息预期强烈",
-    "summary": "市场普遍预期美联储将于12月9日加息，投资者关注潜在的意外因素。",
-    "category": "货币政策",
-    "direction": "利空",
-    "importance": 4,
-    "source": "GN-美联储与利率",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMjlmNG41UURabjRqVU1RYXBmbldNTlY0a29SVjZSSHNZUUtHaVhOdmhDOGY2M3lZMFU3UnlONUhoUTNJRV9hLVI5ZXdDOGp6VXJqT1FGTWswOXFTWDNTblZLVVkxX0FtUUJJSXcwV0dUVlJkU1drajliblhMQmhKSVJfZmhrcTlnZXpMaQ?oc=5",
-    "published": "2026-12-04T02:07+08:00"
-   },
-   {
-    "title": "美国ISM服务业数据超预期",
-    "summary": "美国ISM服务业指数表现强于预期，同时市场关注官员听证会，美股表现分化。",
-    "category": "经济数据",
+    "title": "美企起诉政府索赔关税退款",
+    "summary": "美国企业起诉特朗普政府，寻求高达310亿美元的关税退款。",
+    "category": "关税与贸易",
     "direction": "利多",
-    "importance": 4,
-    "source": "GN-美国经济数据",
-    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQdUZ0ZzRCd2l2SjNhOWlvb3R5ZmVpMFNaRlpZeHBEQ1FMX3BQbGtaZGxaeGxkTmtNd05ZM01VWTZTcTgxbldxS040TU1QVXo4TXJ2YUtHdWZDWGkyazRaQTFiejNMalMxUTlHbzMwam9tWlE1WlY3TkZaUmVmWjFFTURGS3p4YmNQclVQRFJGdWZyOTNMNzFqM1lqdktVOHQxRkk4dVdzcHRva2V1WEJwbkhZSEFQb3BRQjFsXzNadzM3OUlCcVMyVVYzQ2U0cE5ZRWx4b0ROMWwwRTVzWmhwZ0c1WEFpUQ?oc=5",
-    "published": "2026-12-04T03:05+08:00"
-   },
-   {
-    "title": "美库存增加抵消地缘担忧，油价下跌",
-    "summary": "美国原油库存上升，抵消了中东局势紧张带来的供应担忧，导致油价下行。",
-    "category": "地缘与能源",
-    "direction": "利空",
     "importance": 3,
-    "source": "GN-地缘与能源",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPLWFXV2FxSTJUV29STnJYMGxDcFBJUl9ETVBoZHJBUGs3dExHZ0FYWk5WblRPZnl2ME9FWmFoMS1HMVFrbWIwMUgybWllUnZNMENxQ2FhOU1FVDQ3ZmpyLXpoeTdVSlNjRXMtNnJBVVluWWNoRjRfTDY2V3VnNUpuUG9BNW5NVXNIMkV3VXBQcTluTWd3bXBFWHBKek40YndWQ1FHa0RjbkIwb0RqcEN0Qk9FZ1Zxd3dTZjNqZXhNZw?oc=5",
-    "published": "2026-12-03T21:15+08:00"
+    "source": "GN-关税与贸易",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQeHF0U1NBNEhTSFZHbVJwa2JTTVlSTHRCNFJXeFJobTVHTUthZWYtZEU3STR5VURYWlZEeVZiVTI0S1NqazhPN3JGaEhadEk3SWptaVAwNGkxRlN3eXUtbTlWQ2drXzJQNjd0aE9sVnhKSm1lSTFYYzczNUVrNDBjRTZqQ0lWeFRlS3p5cXFjajF6OWFGVjBXWjVtZzlMYWFVeGpDMkx0bUZDNnR5Tks0emFMd25pdWRHV1otUDBMaGhNTlNtaG5FSEpDYXpzR3M3M2ZpUmNn0gHbAUFVX3lxTE10dE9aRWRXeUVVQm5JNDVGLXRlVm05VTlsTFRLUVVDMk1mbktvajA2cmJubnVFQW96cko4ZGVNZEQybjN1NUp6VEk1dFRVMVVnMXdWT3VVVTh2N0pmU2VkSzk5WVhROHNUMHNkSllDX3ZKd3F4ZnpSWE45X1QzQnEyUU4xd0taczdTOEpTRTE4MXVqQ0NaaDN5bk52Z2hnaVhoVnFGbEd4R1ZMamFzQ0dHT2VqbGo2dnlJUWJFa19wMlJJVW1rbU9GVVg2Y2hGNDBiNXZXWXZpLWhSUQ?oc=5",
+    "published": "2026-12-04T10:58+08:00"
    },
    {
-    "title": "荷航因美制裁俄油企停飞贝尔格莱德",
-    "summary": "受美国对俄罗斯石油公司制裁影响，荷兰皇家航空（KLM）停止了往返贝尔格莱德的航班。",
+    "title": "印度服装面临美国高关税风险",
+    "summary": "即使达成贸易协议，印度服装出口仍可能面临高于其他52个竞争对手的关税待遇。",
     "category": "关税与贸易",
     "direction": "利空",
     "importance": 3,
     "source": "GN-关税与贸易",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUklNOEZrMXA0Qy1zQkcxOHpQa3NQSXpyVlJZNVNES2xheDQ4WU9XVFNJSmx5dkpOOG96WkRPSEQ1TVZEel9yV3BoUGZyMzBLdFB3NkdvcG1SUTRERFAwT1o3WERic1BnVWNHVU9Ed29CZ1IyRURkZGVVcHYtdlBUYzRmblBLRFRhZU5lOW9ONENnMjBE?oc=5",
-    "published": "2026-12-03T22:20+08:00"
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUy1LVTJwc3lJS2xBQUpmb0c0aS1qTmVaRFJ0TEdzSC1VVG5XVzJsMUtpOGZCajBWYVZXSV9KS2Eza0szdDZWNXIwZ0MxZzVBS3BQOTFYQ29iWWdPNTJUYzN4bEN5X0JZOWw3OHBWRFA1djZreTFaaGZGUVF3M0JJZWctenBfZW0yaTRtU09FVFQ0T0JkM2JYNVQ5UUo1bTNXSTA4M1JQZG1fRGtrUVdKRmtra1VPLXF4N0wteTl0UQ?oc=5",
+    "published": "2026-12-04T11:17+08:00"
    },
    {
-    "title": "荷兰将对抗美国对国际刑事法院的制裁",
-    "summary": "荷兰政府表示将采取行动对抗美国针对国际刑事法院（ICC）实施的制裁措施。",
-    "category": "关税与贸易",
+    "title": "伊朗寻求邻国协助以缓解美国制裁",
+    "summary": "伊朗正积极寻求周边国家外交支持，试图减轻美国对其施加的封锁与制裁压力。",
+    "category": "地缘与能源",
     "direction": "中性",
     "importance": 3,
-    "source": "GN-关税与贸易",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQM1pkd3c1M1RTcUJyQ3RuR3VIZlhaQXhwSVVOY1NRWXJwRjBJd1U0TkcwZE14dFZ3RUNRZjNJX3ItMDVJQWpPdEh3Nlc1anp3NmFybE1xalhFY0dXN2FwWFhqeVV3dXhRVDRoOWhveVNNaUJHM1JOMXI0ZU1TZ0NIWGxyZmJrenhnTDV4QTJPV3gxNWctRFdvNmZ6Qlg?oc=5",
-    "published": "2026-12-03T22:32+08:00"
+    "source": "GN-地缘与能源",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbDVhenVsTEtFcnFBRVk5ZktSaVpSZlpiLVUweWwwSEYtMGpDRkozNVBJbWlIYkE5SGlIYm9lUkdNYmZkVVZURmkxOEpoME1wSVhrTjVFWk1lQi1LS0w1aC1oOF9uVFY4d0wxRWR0dWpyZWp0YnIyVTVFMm5wOG1TS2hfRlp6RFhxMVFaYVV4RlMzQVllTDNrbDFZUjJQMXVYd0xvTG1NTnJrQkJiVTgtanl3TdIBswFBVV95cUxQbDVhenVsTEtFcnFBRVk5ZktSaVpSZlpiLVUweWwwSEYtMGpDRkozNVBJbWlIYkE5SGlIYm9lUkdNYmZkVVZURmkxOEpoME1wSVhrTjVFWk1lQi1LS0w1aC1oOF9uVFY4d0wxRWR0dWpyZWp0YnIyVTVFMm5wOG1TS2hfRlp6RFhxMVFaYVV4RlMzQVllTDNrbDFZUjJQMXVYd0xvTG1NTnJrQkJiVTgtanl3TQ?oc=5",
+    "published": "2026-12-04T13:45+08:00"
    },
    {
-    "title": "美国对伊经济制裁持续",
-    "summary": "美国实施的“经济弃儿行动”已持续100天，旨在限制伊朗贸易。",
-    "category": "地缘与能源",
-    "direction": "利多",
+    "title": "魏桥铝电拟收购诺贝丽斯中国",
+    "summary": "山东魏桥铝电拟收购诺贝丽斯中国及上海公司100%股权，实现对目标公司的单独控制。",
+    "category": "公司与行业",
+    "direction": "中性",
     "importance": 3,
-    "source": "GN-地缘与能源",
-    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTmlTd2lJc3lENDllNHlZeDFOdll0NXB2WUtpWEtPcGs2eEpjOTNQLWpwTHZueXFfUG1YMzEzZ0FPVTRrakdDZnQtbnlTdDUybkswb3hCM2ZOdTFjaWNuT3VIbmhhRXZRYlQwejJuSG1RSTRmN2QtZ0JCZVRGR1cxZ1FCS2puenJ0WEpWYVM2djR2bnY1a2Y4M0tLblp5RnlKbjRWc21GeEo0UFYtVmtJREUycWdtM1VheTdFYzNETXJKQ2RMYnc4RVc0TjRUQQ?oc=5",
-    "published": "2026-12-04T02:20+08:00"
+    "source": "SHMET铝快讯",
+    "url": "https://www.shmet.com/newsFlash/newsFlash.html",
+    "published": "2026-12-04T15:48+08:00"
    }
   ],
   "meta": {
    "weekend": false,
    "window_start": "2026-12-03T16:00+08:00",
-   "window_end": "2026-12-04T05:31+08:00",
-   "raw_count": 795,
-   "dedup_count": 686,
+   "window_end": "2026-12-04T19:02+08:00",
+   "raw_count": 1068,
+   "dedup_count": 906,
    "failures": [
     "华尔街见闻: ConnectionError: HTTPSConnectionPool(host='api-one.wallstcn.com', port=443): Max retries exceeded",
-    "Mysteel有色: ConnectTimeout: HTTPSConnectionPool(host='youse.mysteel.com', port=443): Max retries exceeded wi"
+    "GN-AI资本开支: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
    ],
    "llm_cost_usd": 0.0,
    "llm_model": "gemini-3.1-flash-lite"
@@ -2109,30 +2119,30 @@
   "varieties": {
    "铜": {
     "inventory": {
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "stock": 2020,
      "change": 0.0,
-     "change_5d": 51,
+     "change_5d": -24,
      "source": "东财/上期所交易所库存"
     },
     "quote": null
    },
    "铝": {
     "inventory": {
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "stock": 27025,
-     "change": -75.0,
-     "change_5d": -450,
+     "change": 0.0,
+     "change_5d": -200,
      "source": "东财/上期所交易所库存"
     },
     "quote": null
    },
    "氧化铝": {
     "inventory": {
-     "date": "2026-12-03",
-     "stock": 181832,
-     "change": -596.0,
-     "change_5d": -20381,
+     "date": "2026-12-04",
+     "stock": 183328,
+     "change": 1496.0,
+     "change_5d": -20109,
      "source": "东财/上期所交易所库存"
     },
     "quote": null
@@ -2147,34 +2157,34 @@
   ]
  },
  "narration": {
-  "tone": "就业极度强劲，贵金属与科技股共振",
-  "macro": "美国初请失业金人数降至57年新低，叠加ISM服务业指数超预期，显示经济韧性远超市场预期。强劲的就业数据强化了美联储12月9日加息的确定性，导致美债收益率曲线短端承压。然而，市场并未出现典型的股债双杀，反而呈现出“强经济+强通胀预期”的定价逻辑：贵金属因对冲潜在通胀风险而大涨，半导体与科技板块则受益于强劲的服务业需求预期。能源板块因美国库存增加而显著回落，地缘政治带来的供应溢价被库存数据压制，显示当前大宗商品交易正从地缘避险转向供需基本面定价。",
-  "indices": "标普与纳指微涨，道指与罗素小幅收跌。市场呈现明显的行业分化，科技与半导体领跑，而传统工业与能源板块承压，显示资金正向高成长性资产集中。",
-  "rates_fx": "美债收益率曲线趋平，5年期利率上行，10年期持平。美元指数走强，与美联储加息预期自洽，但未对贵金属涨势构成压制。",
-  "sectors": "半导体与科技板块领涨，能源与金融板块领跌。资金呈现结构性调仓，从周期性行业流向科技成长板块。",
-  "movers": "Biogen Inc.与F5, Inc.领涨，反映医疗与科技细分领域的强劲表现。DexCom, Inc.大跌，叠加医疗板块整体疲软，显示市场对该行业估值存在分歧。Strategy Inc大跌，或与加密货币市场波动相关。",
-  "commodities": "黄金与白银大涨，铜价跟随走高。原油因库存增加而显著下跌，天然气受供应担忧支撑上涨。"
+  "tone": "宏观韧性压制商品，科技股逆势走强",
+  "macro": "昨夜全球宏观叙事由“增长韧性”主导。美国ISM服务业PMI超预期，叠加印度央行意外大幅加息与欧央行明确的12月加息预期，共同推升美元指数测试年内高位。这种强劲的经济数据与紧缩预期组合，直接压制了以黄金、白银及原油为代表的商品资产，资金从避险与通胀对冲资产中撤出。与此同时，美债收益率曲线呈现短端上行、长端持平的特征，反映出市场对短期利率维持高位的定价。尽管宏观环境对流动性不利，但科技板块尤其是半导体领域的强劲表现，显示出资金在宏观紧缩背景下，依然倾向于向具备确定性增长逻辑的行业集中，而非全面撤退。",
+  "indices": "标普与纳指微涨，道指与罗素小幅收跌。VIX恐慌指数大涨，显示市场在强劲数据发布后对波动率的防御性需求上升。",
+  "rates_fx": "美元指数走强，美债5年期收益率上行，10年期持平。汇率与利率的联动反映了市场对紧缩周期的再确认。",
+  "sectors": "半导体与科技板块领涨，能源、通信服务与金融板块领跌。市场呈现明显的结构性调仓，资金从周期性行业流向成长性行业。",
+  "movers": "DexCom大跌，显示医疗保健板块承压；Strategy Inc受加密资产波动影响大幅下挫。相反，Biogen与F5 Inc因强劲表现领涨，半导体个股如Lattice与CrowdStrike涨幅显著，反映出AI与科技赛道在宏观逆风中仍具备极强的资金吸纳能力。",
+  "commodities": "贵金属与能源全线收跌，COMEX白银跌幅居前。铜价受宏观紧缩预期压制小幅走弱，矿业股表现分化。"
  },
  "commentary": {
   "铜": {
-   "tone": "外盘反弹，供应扰动支撑价格",
-   "market": "COMEX铜收于12532.18美元/吨，单日上涨1.71%。铜矿板块表现强劲，Ero Copper上涨4.36%，哈德贝上涨1.64%，自由港上涨1.38%，南方铜业上涨1.12%，泰克资源上涨0.53%。美元指数上涨0.2%，标普500微涨0.06%。在美元走强背景下，铜价仍录得显著涨幅，显示出较强的抗跌性与多头情绪。",
-   "supply": "必和必拓与Lundin正式批准阿根廷大型铜矿项目，长期供应预期增加。短期扰动方面，Highland Valley铜矿罢工谈判重启，劳资双方持谨慎乐观态度，市场关注后续复产进展。",
+   "tone": "外盘回调，矿端扰动与成本博弈并存",
+   "market": "COMEX铜收报12,289.67美元/吨，单日下跌0.77%。尽管铜价回调，但隔夜铜矿股表现强劲，自由港上涨1.38%，Ero Copper涨幅达4.36%。标普500微涨0.06%，但VIX恐慌指数大涨11.05%，显示市场避险情绪有所升温。美元指数上涨0.24%，对大宗商品构成一定压制。",
+   "supply": "供应端扰动频发。BHP承诺投入43亿美元开发Vicuña铜矿项目，长期产能预期增加。然而，美国联邦法院维持对Pebble铜金矿的否决，限制了北美潜在资源释放。此外，俄罗斯通过法案对铜矿企征收30%超额收入税，将于2027年1月生效，市场预期此举将推升矿企运营成本。",
    "demand": "消息面无新增需求侧信息。",
-   "inventory": "上期所交易所库存2020吨（单日+0，五日+51）。LME铜库存降至347525吨，单日减少4850吨。LME注销仓单为41475吨，注册仓单306050吨。上期所库存维持低位波动，LME库存单日出现明显去化，库存结构整体偏紧。",
-   "conclusion": "当前主导矛盾为供应端扰动与低库存支撑。若LME库存去化趋势逆转且Highland Valley铜矿罢工达成协议，则当前铜价上涨的驱动力将显著减弱。"
+   "inventory": "上期所交易所库存2,020吨（单日0，五日-24）。国内电解铜库存为5.87万吨，较上周减少0.83万吨，延续去库趋势。本周上期所铜库存减少5,474吨至30,003吨，降幅显著。交易所库存与社会库存均呈现去化态势，低库存状态对价格形成支撑。",
+   "conclusion": "当前主导矛盾在于低库存支撑与宏观避险情绪的博弈。若COMEX铜价跌破近期震荡区间下沿，则低库存带来的支撑逻辑将面临证伪，届时需警惕盘面进一步下行风险。"
   },
   "铝": {
-   "tone": "美元压制显现，供应扰动与库存分化",
-   "market": "美元指数升至21个月高位，对以美元计价的金属价格构成压制。标普500指数微涨0.06%，VIX恐慌指数上涨0.44%。市场整体情绪受宏观流动性收紧预期影响，铝价面临外部宏观环境的持续压力。",
-   "supply": "印尼10月铝出口激增31%，新冶炼厂投产带动全球铝供应边际增加。中国11月烧碱价格下跌6.06%，反映氧化铝需求疲软，侧面印证氧化铝生产成本压力减轻。欧盟拟于2027年5月限制铝废料出口，长期看将减少全球再生铝原料供应。",
-   "demand": "消息面无新增需求侧信息。",
-   "inventory": "上期所铝库存27,025吨（单日-75，五日-450），氧化铝交易所库存181,832吨（单日-596，五日-20,381），两项库存均呈现持续去化趋势。截至12月3日，中国电解铝社会库存为38.1万吨，较11月30日增加0.8万吨，交易所库存去化与社会库存累库形成背离。",
-   "conclusion": "当前主导矛盾在于宏观美元走强与国内社会库存累库对铝价的压制。若社会库存转为持续去化且美元指数涨势放缓，则当前近端压制解除。若社会库存持续累库，铝价将进一步承压。"
+   "tone": "宏观压制显现，铝价弱势震荡",
+   "market": "12月4日沪铝主力合约收盘报20975元/吨，下跌275元/吨，跌幅1.29%。外盘方面，美元指数升至21个月高位，加息预期增强对以美元计价的铝价构成压力。美股标普500微涨0.06%，但VIX恐慌指数大涨11.05%，市场避险情绪升温。",
+   "supply": "欧盟计划从2027年5月起限制铝废料出口，该政策可能影响全球再生铝供应流向。消息面未提及其他矿端及冶炼端新增扰动。",
+   "demand": "现货铝锭升水大幅滑落，下游除刚需外采购意愿偏低，整体消费表现不兴。",
+   "inventory": "上期所铝库存27025吨（单日0，五日-200）。国内主要市场电解铝社会库存为38.1万吨，较11月30日增加0.8万吨。氧化铝交易所库存183328吨（单日+1496，五日-20109）。铝锭社会库存转增，与交易所库存的低位震荡形成对比。",
+   "conclusion": "宏观美元走强与下游需求疲软共同压制铝价。若社会库存转为持续去库且现货升水企稳回升，则当前弱势格局有望扭转。"
   }
  },
  "meta": {
-  "generated_at": "2026-12-04T05:38:40+08:00",
+  "generated_at": "2026-12-04T19:05:26+08:00",
   "cost_usd": 0
  }
 }
