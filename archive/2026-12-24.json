@@ -214,13 +214,13 @@
    {
     "sym": "CNY=X",
     "name": "美元兑人民币",
-    "close": 6.681,
+    "close": 6.6713,
     "prev_close": 6.7052,
-    "chg": -0.0242,
-    "chg_pct": -0.36,
+    "chg": -0.0339,
+    "chg_pct": -0.51,
     "session_date": "2026-12-25",
     "prev_session_date": "2026-12-24",
-    "quote_at": "2026-12-25T02:31+00:00",
+    "quote_at": "2026-12-25T21:32+00:00",
     "span_days": 1,
     "volume": null,
     "vol_ratio": null,
@@ -234,7 +234,7 @@
      6.7052,
      6.7052,
      6.7052,
-     6.681
+     6.6713
     ]
    }
   ],
@@ -1850,257 +1850,237 @@
    ]
   },
   "meta": {
-   "generated_at": "2026-12-25T02:31:50+00:00",
+   "generated_at": "2026-12-26T02:18:37+00:00",
    "session_date": "2026-12-24"
   }
  },
  "news": {
   "AI": [
    {
-    "title": "特朗普将签署对华芯片出口管制法案",
-    "summary": "特朗普确认将签署国会全票通过的芯片出口管制现代化法案，进一步收紧对华高端计算芯片限制。",
+    "title": "台积电产能利用率达97%，拟2027年涨价",
+    "summary": "受AI订单强劲驱动，台积电先进制程产能利用率升至97%，并计划在2027年将代工价格上调5%至10%。",
+    "category": "供应",
+    "direction": "利多",
+    "importance": 5,
+    "source": "SMM资讯",
+    "url": "https://news.smm.cn/",
+    "published": "2026-12-25T16:18+08:00"
+   },
+   {
+    "title": "SpaceX大模型训练效率大幅提升",
+    "summary": "SpaceX利用22万块英伟达GB300芯片，通过自研软件将训练周期从6个月缩短至20天，显示算力需求极高。",
+    "category": "需求",
+    "direction": "利多",
+    "importance": 5,
+    "source": "财联社电报",
+    "url": "https://api3.cls.cn/share/article/2573356?os=web&sv=8.4.6&app=CailianpressWeb",
+    "published": "2026-12-26T01:28+08:00"
+   },
+   {
+    "title": "特朗普拟签署对华芯片出口管制法案",
+    "summary": "特朗普计划签署法案，进一步收紧对华AI芯片出口管制，可能引发产业链波动。",
     "category": "宏观政策",
     "direction": "利空",
     "importance": 5,
-    "source": "GN-AI芯片",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbW1ET2FlQUhOS1dyTkhtVmdJOEZQdEtYaF9ITlRxVTRROEZ5ODVOa3pNZi1HbkR1X2RrOVMwdkNaVHpUZmRLR01SbmJSYVhIS0J4ajB3ZFZQb0MyMUEtMlNMekM4S0lkRVJaU2k3bl9ILVlGN05iQlJpQzMtMThTSWQxbkh0WXVlTElKQ0lXajVTUHAwdEVQX3NNdi1rdw?oc=5",
-    "published": "2026-12-25T08:25+08:00"
+    "source": "GN-关税与贸易",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTEpDbDhnT0lVcUI4RFFIc3JjYkdYdV9jMmtSV1ZWd25nZk9PLVE0VlhjYjlqa0FXUmlhNURickpKczdIemtvdlgwd0FJNjA1NWJGSkQ5QVpkajA0dWQ4OWZjMWUtT2djaDVmdVpzcWd2TUpaYXA5MXJEMmEzRkRHSkktUXJkc19XckRfYzFMZnV3WDdObDJwU1JFRnVUemN6LWFPd0s4VVFlV1JlVXpv?oc=5",
+    "published": "2026-12-26T08:00+08:00"
    },
    {
-    "title": "智利下令关闭英美资源铜矿",
-    "summary": "智利政府因安全问题下令关闭英美资源旗下的Los Bronces铜矿，直至其能安全运营。",
-    "category": "供应",
-    "direction": "利多",
-    "importance": 4,
-    "source": "GN-铜矿供应",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOd212RVk5UkFDdG5qSlFZVWNFME90WVZxd2VaYnQwckEwalZVZXpFWmVDa2dhWWM4SXExLVJwQVB3WS0xZWFPODBmbXpYc3c0VUR1MURjcG81eU93ZURlbWZtaUxreHdQVFQzQ1ZxUm03US1WMHpuN25xU2dRR2MyVll3WDZWSUlzZXZRN0tjX1ZTSzR5NG1waXhWYnJkeHhOLVRmeXNvTUdOejVpampYX3lyRk0?oc=5",
-    "published": "2026-12-24T20:45+08:00"
-   },
-   {
-    "title": "日本担忧美国半导体出口管制法案",
-    "summary": "日本经济产业大臣赤泽亮正对美国新半导体出口管制法案表示担忧，认为其可能损害国家主权下的出口管制前提。",
-    "category": "宏观政策",
-    "direction": "利空",
-    "importance": 4,
-    "source": "GN-半导体",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5EdkFhREZRbXhyZzkxSXZieEdTNW80T2h1bGNwUmtQZkswdHYxTzN4Q1l6UUJxQkloNzZXX2xweDVxUm5hdEtzNzdzRDhId1lTUlc3c1dnN05YRG9DU0pfeWZLNjdmQmROUEJLc2d2YTVqekJUaGc?oc=5",
-    "published": "2026-12-24T20:48+08:00"
-   },
-   {
-    "title": "PJM电网拍卖缺口达16GW",
-    "summary": "PJM电网拍卖出现16GW电力缺口，且未批准削减数据中心用电以保障民用的方案。",
+    "title": "分析称2027年数据中心建设面临融资瓶颈",
+    "summary": "SemiAnalysis指出，由于小型云厂商和实验室资金短缺，2027年数据中心扩建计划可能面临融资墙。",
     "category": "需求",
     "direction": "利空",
     "importance": 4,
     "source": "GN-AI资本开支",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRFRWZmdRLVd5NEo4LW9ZZmRFQ3hWMGdfLXNSSGE3WjNjWjFlLTl1c25KYlJIRkZteVlFVm8xNzk1TjJiQ3k1d2tFQVliUUJzZ25CdzBDUjU0UThLYUNJbHJhQnVZMnF1dWI0N3FldWpBU0xjbTB6eWhxWWpfVnNwTVJnQ0NkRzB1TWpFNUthY0pZNlNScnFpUmZBdXI2MVZEOTBGQ2NOWjNtekdBeEdXYi1FY1NqM25Kc3lxVXlRYmdWUlp5N3J3RGdHMzdZbUgx?oc=5",
-    "published": "2026-12-25T00:05+08:00"
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qVG5Gc3JmTEc5Z195TTRkTFdyNEN4ZGxXMEswVnF2RzZoNy1nbEtBemQ5TnF0VEZyajIwSlV0UXM3U3Jic3Q3LXVqcnFBVm1PMUxraGZZOWk5eGc?oc=5",
+    "published": "2026-12-25T19:08+08:00"
    },
    {
-    "title": "台积电销售额强劲增长",
-    "summary": "台积电月度销售额表现强劲，反映出2027年半导体需求前景依然乐观。",
+    "title": "纽约州延长大型数据中心建设限制",
+    "summary": "纽约州进一步收紧了对大型数据中心建设的限制政策，可能影响当地电力基础设施扩容。",
+    "category": "公司项目",
+    "direction": "利空",
+    "importance": 4,
+    "source": "GN-AI资本开支",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdUVMeDJ3amdVVUUxWDV3TEVKOW9rUWFBemVrY3N1Y2lZU3dsUk1Zam9qOV9Zd00xWGZkUko3VG55UUYyUzNscmU0dm9HN3M4OEhWRUloV3pYRnVOSWdPbHA1WG5SSDkzb2R0STZzTVRIUTB6bURMU2ZTQW9ORmtoM1dWTUNmbElWbXVZcTBaWkNsYlExNXRZUmJsZDNxUHB0bG1VTGVWOTNDaGhibVViR1U1TS01QnN3cVFhV3FUU3BhLXpMYlE?oc=5",
+    "published": "2026-12-25T20:44+08:00"
+   },
+   {
+    "title": "中国考虑对稀土实施出口禁令",
+    "summary": "针对美国拟签署的AI芯片出口法案，中国考虑采取稀土出口禁令作为反制措施。",
+    "category": "宏观政策",
+    "direction": "利空",
+    "importance": 4,
+    "source": "GN-AI芯片",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcXhRTjZ6Qzdvak9Nbll2RGU2WGIzU2V1cUlvRU5oVlA2X1UtdklNTmRtdDlNQkszZjZseUxWMW96R2Z4MjV0alY3TExaR19ZU2s3QlZZMG1vbU54ZVVmM1FZVFg3M0w3MHlTUkNpdlNxclVhTTZKeGVuVl9wdjd0RlZDeS1wN2Q1ZEJ4OTFmekpqYXZxVUtMT1hMZ0xLUkxvMUI4?oc=5",
+    "published": "2026-12-26T04:36+08:00"
+   },
+   {
+    "title": "软银俄亥俄州数据中心项目融资受阻",
+    "summary": "受IPO暂停影响，软银在俄亥俄州规模达5000亿美元的数据中心项目面临融资不确定性。",
+    "category": "公司项目",
+    "direction": "利空",
+    "importance": 4,
+    "source": "GN-AI资本开支",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNTU5fNnVNVnhvZWQ0YlhrVHVFbi1rVmxOVTE4Uy1HT1BEWEdVb1FwOE1wM0dqd3FzZWhEZ2Qxemw1SnpEZF9FM1BobnRWWlM0Zmh4cWM3Qjk3c1VGRmdyM1lERXN2LThaMUl2d3BsekhjWjlHY2xMWjV6STN2OW9iRUhoQklrYzFnRnhFckFqeVU5UDFtZElTMDUtTnlYUWhxcDU1WDIwYTYwUXdiblVscmxtWEJNbThTdDBCMDRqUTJjYzlCUVUtMVQxTXBTb0Y5aXFxVzJiRQ?oc=5",
+    "published": "2026-12-26T05:15+08:00"
+   },
+   {
+    "title": "英特尔考虑采用台积电2nm工艺",
+    "summary": "英特尔拟在下一代CPU计算模块中使用台积电2nm工艺，将改变代工市场格局。",
     "category": "供应",
     "direction": "利多",
     "importance": 4,
-    "source": "GN-半导体",
-    "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQT0w0OW55Q1NqNFpBS1J0S0dxTk1yRVpMNmlPdjIwOFMydzhWbTJ3emdSU2pCenllSzUtZ2huVHhPaGxDOUliNUJHcDZETElpYjhzcTBnN1Y5ZEk0YVBoR2JCblJKOVNGS1pIcDVLWUxtTGRtN0gtdGstd3JQR19wMEc3WmkzbVNJQ2JNVmt0aF8tYW8tUzRrczVPd1gxSWJGNnk5V1hCZVNqODk3Z08zdXl0RVlzOWpYRTZPUFpnNU9pSThQeG5wakd5SUpLTkhwYnlVbk9zcUgxcDNKWWZyREhkc19VRXhIZlZGWnFrSXI4RzRyVk1vYXhrY19rb0lIc254VXdjYXc4SFZvNlc3M2dtbEt0RHU3VFYteDNXeHoySjg?oc=5",
-    "published": "2026-12-25T02:05+08:00"
+    "source": "GN-AI芯片",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkWHlldlk1RnVVWXhFZzk2QlplWGlBVnhRbDU1REY4T1YwV2J3cWFjdklOckF0U3NZUHlxY21RU285c3dJSVBnTko1dUd6MmVoVkpFWGd2Rm0ybmx4a3V2UFFYcnY0QVE2Q3Awb0cwQjhzZUFGMVE?oc=5",
+    "published": "2026-12-26T07:35+08:00"
    }
   ],
   "铝": [
    {
-    "title": "LME再次干预铝市场，下调升水上限",
-    "summary": "LME一个月内第四次干预，将铝隔夜升水上限及空头延期交割费率均减半至0.25%，以缓解市场挤仓。",
-    "category": "宏观政策",
-    "direction": "利多",
-    "importance": 5,
-    "source": "SHMET铝快讯",
-    "url": "https://www.shmet.com/newsFlash/newsFlash.html",
-    "published": "2026-12-25T07:29+08:00"
-   },
-   {
-    "title": "12月24日国内电解铝社会库存增0.6万吨",
-    "summary": "国内主要市场电解铝社会库存为40万吨，较12月21日增加0.6万吨，主要增量集中在巩义和上海地区。",
-    "category": "库存",
-    "direction": "利空",
-    "importance": 4,
-    "source": "SHMET铝快讯",
-    "url": "https://www.shmet.com/newsFlash/newsFlash.html",
-    "published": "2026-12-24T16:33+08:00"
-   },
-   {
-    "title": "11月我国铝土矿进口环比下降13.2%",
-    "summary": "11月进口铝土矿1710万吨，其中几内亚进口量环比下降19.4%，供应端波动引发市场对原料成本及供应稳定性的担忧。",
+    "title": "IAI：前11月全球原铝产量降0.81%",
+    "summary": "2026年1-11月全球原铝产量同比下降0.81%至6716.1万吨，主要受中东和非洲地区减产拖累。",
     "category": "供应",
     "direction": "利多",
     "importance": 4,
     "source": "SHMET铝快讯",
     "url": "https://www.shmet.com/newsFlash/newsFlash.html",
-    "published": "2026-12-24T17:11+08:00"
+    "published": "2026-12-26T08:48+08:00"
    },
    {
-    "title": "2026年1-10月中国铝贸易数据",
-    "summary": "2026年前10个月，俄罗斯是中国未锻轧铝的主要进口来源国，进口量领先194万吨。",
-    "category": "供应",
-    "direction": "中性",
-    "importance": 3,
-    "source": "GN-铝供应",
-    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNblUyVXo1TXRqdWtHeVVtdHNGSURkSnZVbFFuWFdqWHVseFFLNkQ1ZDRYYmVCQXlKOUpoWS05UE0wNEl0T1lab20tYWVsemlkTDJUM3QwN2pnZ01QVUtXcTR4SWFlMnd2SlFkTDlWdlNBM0FOWXhJdVFBWnRGSFp5aVg3Y3RJcldqRXplT3VmWFpzZ3FtdWx5UmpGV0hkMXdjZ0NnYkZreWR0eUdyMlZWLUdabW5lNFRMaVRlNUIwdHJOQXU2VVV1SDlwRl8tSzgzTkRTejBR?oc=5",
-    "published": "2026-12-24T18:01+08:00"
-   },
-   {
-    "title": "Vedanta铝业批准340亿卢比回购计划",
-    "summary": "Vedanta Aluminium批准了340亿卢比的回购计划，旨在支持其原铝生产能力的扩张与运营。",
-    "category": "公司项目",
-    "direction": "利多",
-    "importance": 3,
-    "source": "GN-铝供应",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSGl4QkdPMU9oZndDdWtCNVo2QWNJSkVSQndNWTZmREI4NTMzTXFFZVBQME9lb1lPOEFEMnkySTNFa0xweEpPSExfVjdtWGJZRFBuSy1ra0x6Zk9tYWhsbURqRFFNSkZtc2Eza0RHV1EyNnBwRGowYnN5dGlldk1VX3JETkhFcHdHc0tpaDlDU1BMNWhCdmhudk1GbkRaaFI3RnhJUzVtOHBHd0E?oc=5",
-    "published": "2026-12-24T19:15+08:00"
-   }
-  ],
-  "铜": [
-   {
-    "title": "Los Bronces停产影响约1.5万吨铜",
-    "summary": "停产延长15个工作日，预计影响约1.33万吨铜精矿及0.18万吨阴极铜产量。",
-    "category": "供应",
-    "direction": "利多",
-    "importance": 5,
-    "source": "SHMET铜快讯",
-    "url": "https://www.shmet.com/newsFlash/newsFlash.html",
-    "published": "2026-12-24T19:56+08:00"
-   },
-   {
-    "title": "中国铜冶炼厂未设2027年一季度加工费指导价",
-    "summary": "CSPT连续第八个季度未能形成指导价，反映出铜精矿供应持续短缺及现货加工费处于深度负值的严峻现状。",
+    "title": "IAI：前11月GCC原铝产量降30.26%",
+    "summary": "受地缘冲突导致设施中断影响，GCC地区前11月产量减少约170.6万吨，预计2027年一季度恢复满产。",
     "category": "供应",
     "direction": "利多",
     "importance": 4,
-    "source": "SHMET铜快讯",
+    "source": "SHMET铝快讯",
     "url": "https://www.shmet.com/newsFlash/newsFlash.html",
-    "published": "2026-12-25T08:42+08:00"
+    "published": "2026-12-26T08:48+08:00"
    },
    {
-    "title": "LME铜注销仓单数据",
-    "summary": "LME铜注册仓单为325300吨，注销仓单为25900吨。",
-    "category": "库存",
-    "direction": "中性",
-    "importance": 3,
-    "source": "SHMET铜快讯",
-    "url": "https://www.shmet.com/newsFlash/newsFlash.html",
-    "published": "2026-12-24T17:15+08:00"
-   },
-   {
-    "title": "LME铜库存增加1400吨",
-    "summary": "LME铜库存最新报351200吨，单日增加1400吨。",
+    "title": "日本买家谈判大幅降低铝升水",
+    "summary": "受需求疲软影响，日本买家在长协谈判中寻求大幅降低铝升水。",
     "category": "库存",
     "direction": "利空",
     "importance": 3,
-    "source": "SHMET铜快讯",
-    "url": "https://www.shmet.com/newsFlash/newsFlash.html",
-    "published": "2026-12-24T17:15+08:00"
-   },
-   {
-    "title": "智利矿山停产支撑铜价上涨",
-    "summary": "智利矿山停产及中美贸易局势缓和共同推动铜价上涨。",
-    "category": "价格交易",
-    "direction": "利多",
-    "importance": 3,
-    "source": "GN-铜矿供应",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XbVZJM3MtRTNyNXdJQ3lGTHo5X2wtcGFkbnZteEpqbzBtUlV2WnRhM1Y4TjQ2TzhqT2pfWDl0NVdPXzVjclBGckFfZ0Z0dXhNdG83anBR0gFWQVVfeXFMT1dtVkkzcy1FM3I1d0lDeUZMejlfbC1wYWRudm14SmpvMG1SVXZadGEzVjhONDZPOGpPal9YOXQ1V09fNWNyUEZyQV9nRnR1eE10bzdqcFE?oc=5",
-    "published": "2026-12-24T20:02+08:00"
+    "source": "GN-铝库存政策",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMFcxVzhKUm04NTdBcWw5YnVJSF9GV2NlTlFWYzhfX0lkRkhTRk41SWJSaFF3QXZTOFpfbEh5VDRSQlB6cTloSTBDbXV1VlU5dzJxeGM4M0NfVkxDYjZueDl6eUxaQUpVVE9tRzRHY2w0TnZiZzJaX1lzUWZOU213V0ZCMjExRmdWYUJ6ZkpEWFZQbFh2U3J5MWVLdEJOOFZKQ3VBN1JoQVFfUmxfMkpnT2trYVQ2UWRlWml3eFBONFNaVkhPMTBXaVpJcFJvVkV6dUV5X2M4TENFWU1t?oc=5",
+    "published": "2026-12-25T17:24+08:00"
    }
   ],
+  "铜": [],
   "宏观": [
    {
-    "title": "高盛预测美联储1月加息将是本轮周期最后一次",
-    "summary": "高盛宏观展望报告指出，美联储在2027年1月的加息将标志着本轮紧缩周期的终结。",
+    "title": "央行四季度会议强调持续宽松",
+    "summary": "央行四季度会议确认持续宽松政策，首次将债市波动定性为“非理性交易”，并增加资本市场稳定机制。",
     "category": "货币政策",
     "direction": "利多",
-    "importance": 4,
-    "source": "GN-美联储与利率",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcDZ4ZTd1MTFsUUVZRHRoSEJhYjIzeWxBb3JyNFZBWnVPODI5dHE1U2VYNVlKdS02TlNTNnk2M2VXRUYybnMyWGNkbDN6ckRRTElnMlhOYmt6X2VfQnBsb0Y2eENvME5EZW5jZGFGdjZzNU5xSFVKcVBKNFBDMzJIbE93eFVWQVd3Q0J5NUZnamozYTZTN0tpeTZLN1FESjVlVXh3ZjI3V0ctaFU?oc=5",
-    "published": "2026-12-24T21:33+08:00"
+    "importance": 5,
+    "source": "GN-美债与美元",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8tT0plTU1NRUItXzdVV09XVFFLSGdaQ3M0NVRMMmdGSUtIRjlFVldONHpCVzIxc0s3OG8zSnB0NUlfM01BNXo2dHVHWkduOFJuWTVwYnRVOE9VM3VHdlQxQnAzN1F0Rmxqd1pidTRtNGhDZV9DQ2c?oc=5",
+    "published": "2026-12-25T20:25+08:00"
    },
    {
-    "title": "顽固通胀重燃美联储加息辩论",
-    "summary": "美国通胀数据表现顽固，市场重新开始讨论美联储进一步加息的可能性。",
+    "title": "日本央行设定2027年一季度购债规模",
+    "summary": "日本央行将2027年第一季度每月国债购买规模设定为2.1万亿日元。",
     "category": "货币政策",
     "direction": "利空",
     "importance": 4,
-    "source": "GN-美联储与利率",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQckktNk1jdzBaUnBDaWpzeTJoeF9uTVQzd1dhd0ZpQ29wMVpMZl96ekhzSFBsdE9SeEJDb2hpTlZOcnMxU1ZWc1luVUJmaEl2XzdYRDMyd1RaaWtDVkN2UDhaclo4cW9UT0oyTFFMR3VQbVFSZ0EwcnJlbVVLdjZLaG1tZ3dhbFlqaDNpZjl5dEt5SVhiZm1QZzVmWVZXUURETDE2QXRYZThuU2N5cGh2VmREU1dLbmNJ?oc=5",
-    "published": "2026-12-24T22:20+08:00"
+    "source": "GN-央行与全球",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTFJRY3ZiUnc4Ymt3ei1XdHdFSEhmd3ZDOWVyUmxVLWtfQXEwbmx2cDRDeXlmQ2RCbGs5TnhqR2xRSGVuZlhoTjZjWG4xYWo5Njg5VTlPZWJ5NE9lbEFXcGxmQk4tRDY2MnQ2eG5ITHhSSldIcWtjQkVZTFhjYmVqN1c4M0dPbE0zcEVHeDZ5SkRNOUFYaUhvcVhLcGd5Wk1HNnB0ZzFqUnF4dl9ESUlTNHpn?oc=5",
+    "published": "2026-12-25T19:34+08:00"
    },
    {
-    "title": "亚特兰大联储下调四季度GDP预期至1%以下",
-    "summary": "亚特兰大联储GDPNow模型显示美国四季度经济增长动能显著放缓，预期值已降至1%下方。",
-    "category": "经济数据",
+    "title": "菲律宾宣布国家能源紧急状态",
+    "summary": "受伊朗战争引发的亚洲能源危机风险影响，菲律宾宣布进入国家能源紧急状态。",
+    "category": "地缘与能源",
     "direction": "利空",
     "importance": 4,
-    "source": "GN-美联储与利率",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB0Ri1pZ2ZDZUZwTTNjaEgzZlljXzlqdk9DV3lJRW9VTER4X2xNMHRva3V3bjdlcWZaTlBHR1NNazgxdU5kVnN4SFNjcWdaM0ZlU3hTdlJZS2UyWTF1bkNyOFJma0s1d2xKampGQjdIbVVCSVN6TjFnekZBZw?oc=5",
-    "published": "2026-12-25T02:41+08:00"
+    "source": "GN-地缘与能源",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeE1ldVFZSXdBWWRGcDlTNDdpaEE0aFNicTNidEJrLWlycTQ4NDlqdzFhdXk2cl9XWXRxdExqWFhtcDgzNzdNMTljVmVCQ28zQjhIM1hzUXd5TllON2dEaGZYTm8xSUNtT0xQUm5fOVQzX19RT1E5b3FYVmpXejZWYkFnenVmMllSOVAxNk8xMFRSUXgwblJ6TFdkUXgxbzU3ZFQ2cnNxXzVZeVVhY1VkUzdB0gG3AUFVX3lxTE5mSTJ3M2xnS2g1Nm80TzZ4WGtla3RQSWkzdjRXRXNacWtJQUZvSTdRbXltSy15ZW51cGhzTnBVRXZ0X0JMT1h3Y0ZBOWZrNlZHWGszR3RmVGxRTGFNaUdIMzJpSWRYM3pFY1U3aEtlYnlubVJtZTFyWDRHdExfYnlySWFibktCN2ZPTjROSjgtVnB0Ymk2UkxIdHJkTEVuQWxEM0NMMzBKXzI3dmE4ZENUdllMakRXSQ?oc=5",
+    "published": "2026-12-25T20:51+08:00"
    },
    {
-    "title": "中美延长贸易休战协议",
-    "summary": "中美双方在科技霸权竞争加剧背景下，达成延长贸易休战的共识。",
+    "title": "美汽车行业警告加拿大关税威胁",
+    "summary": "美国汽车行业警告称，若特朗普政府按计划于1月1日对加拿大征收关税，将对美国汽车制造商造成灾难性影响。",
     "category": "关税与贸易",
-    "direction": "利多",
+    "direction": "利空",
     "importance": 4,
     "source": "GN-关税与贸易",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUTM5NzNyV3p4MU94a0Z0TFQ1Zl9GU3AyektzeFF6NklLSTBrR3h2VF9Ndl83eDZTYm1SUXZjdFlQN3NtTVo1SVU2ZFZhZjdSeUpUWXdjM2tvUHNObG1OVUNuTTQzRUFGOUVtek0wUUlrMHVZM1NRTDJUS2RRVzBFNzJWdXA?oc=5",
-    "published": "2026-12-25T08:33+08:00"
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSng1eEYwX2VBWmliMzNXd0VaYWVmR3doR0VvdmhnVHI5dVpDdnFtNUhPZjVoT2s1Y3Z4VHk0WldhZkE2NTlwYWludEFQR2luUVViQnRTaXB1MlVnSUNBZ092ME1NOFZDMFRXbEt3bFlvQzdCZWM2c3k1Nl9OU0VoQ3d3?oc=5",
+    "published": "2026-12-26T00:02+08:00"
    },
    {
-    "title": "美国通胀触及三年高点",
-    "summary": "通胀数据触及三年高位，对美联储货币政策构成进一步压力。",
+    "title": "东京核心CPI升至3.1%，创18个月新高",
+    "summary": "东京核心CPI同比上涨3.1%，通胀压力上升增加了日本央行进一步加息的可能性。",
     "category": "经济数据",
     "direction": "利空",
     "importance": 4,
     "source": "GN-美国经济数据",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaGd2RFEtNzZ4R0hteUNNeGNtMlJ4cUViMm9COGNmU2M3bXh5YkttT214bmh3RDBMdEJfZGZwZXQ2SGxDVGV5UFpnbk53bXRMVWYtTUpScng4dmRZc3ZndThLbDMteGhnVXlaelJLSlJsdVI5dVA2aEpFVk13STQ3d2pNSXd5TExhTllja0ZSalJ4Y2ZLQ2tXLTJVcVFmSm9w?oc=5",
-    "published": "2026-12-25T08:37+08:00"
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE80XzNzcFNGOW94alpkUkprNVFlMEhZSjdDeUVNdGdUUUlpN1pMLXlDdkNRM2lXSjM4YWRjemp2cTN4LXhFVnIzS3JrbmMxTGxDdlJnWg?oc=5",
+    "published": "2026-12-26T04:23+08:00"
    },
    {
-    "title": "特朗普对无烟煤进口征收100%关税",
-    "summary": "特朗普签署行政令对无烟煤进口征收100%关税，旨在提振美国本土煤矿产业。",
+    "title": "特朗普对炼钢用煤进口征收100%关税",
+    "summary": "特朗普以国家安全为由，对进口炼钢用煤实施100%关税，可能推高相关行业成本。",
     "category": "关税与贸易",
-    "direction": "利多",
+    "direction": "利空",
     "importance": 4,
     "source": "GN-关税与贸易",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSTBFWENIUnU2UTA2TFNocXVpMUhneGJTdHNpaWhISUdabG4zcmptSGZITnZ0aGkxUnZLUHBOSkRDOXFXNVZNR3lyM0xyMlg4cGtnUjRXQnVfRjVPdUdjYlRaQVpqRDJUaDVnQ1ExSi1nZDRUQWtpM1BIWHdEZ1NnWHktdzJQTl81cWprVF9UV3k5YmtSd2s3RFR4eW50ckdNOXfSAacBQVVfeXFMT3F0RjlkY3hHLXc0VjBjVlpGYWdhdGVsLW91bU9oVW4xUkhvdHg5aDctMzA1OEJWcVFnRVE5MXlQZjYwME0wVWNBNVFFNF8tZXFwb19xUDZxbnZQcE1FMEdGellIYlZaZlhZdmpTM3JSTWRpdjlxU1lMOGtPVE5sV2V1bW1ZYkRYaHJFU3BBOFJXcEpiUUtmUlB5NTNCNW1HWnZLNXE4Smc?oc=5",
-    "published": "2026-12-25T10:20+08:00"
+    "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPN3JQbHYxb1NWeXk4MV9fdDdlb3IxVkk5cUhJOUFCdk5fNUN5MThLUy1aTkJUYURSZFo0V3BfTGRydkZiODRpRWZ5S1NSR1NYM0ZjcGo1QURnVVhaYnhvQ2MydDVJejZzWVU0Y240bE0wX01sV3kwcFNuWU9WVnp1ckt4bEJ0UVJOVkJGV2J0ZlpJYjlUTWU3cUp5bFJ0SUVpNzcyY0F2bTZ1TXhEdUp4SElic252Wk45QXRxbmZzOUlXcTdfRkVjSnpKNnZxdFR5V1ZKYUFBOHljeUVlTzNxS3pCVm1yc0RZS2RrREszYjYzUHRmWUNmTnYydFlSZ2dKU2JMcVRn?oc=5",
+    "published": "2026-12-26T06:21+08:00"
    },
    {
-    "title": "英美资源Los Bronces铜矿停产",
-    "summary": "英美资源旗下的Los Bronces铜矿发生停产，可能影响全球铜供应。",
-    "category": "公司与行业",
-    "direction": "利多",
+    "title": "美国三季度GDP终值确认为4.3%",
+    "summary": "美国三季度GDP终值维持在4.3%，但个人消费支出数据被下调。",
+    "category": "经济数据",
+    "direction": "中性",
     "importance": 3,
-    "source": "GN-铜矿供应",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAydEFaeEZCdFFsUG1OYm5zanJUMERMem5KVThucnhuSng1dTN4Yjh1aHFtZGNBbjkwT2dmSWhfZHJLOTYyaFVQNjV6WWItMFhGUWt1RmFSMFJwMmZJSWN5VTZrZkNLLTZCRWlSMGpRNXJYZ0JWeGVpRUswZTg?oc=5",
-    "published": "2026-12-24T22:25+08:00"
+    "source": "GN-美国经济数据",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYnhOSWsxbDN1Y1RHMW1jVktGQ3NnbW9vTko2MjMxbl9TWWJmUmZ4NEVWZkZsRmE1cUJjdTRqMmpZal9HT3g2UThJLThURlNOdFhOTmdBM2NFcHM3WEZSdjFvWUFTdlZaTmtCRnpuN3lGNjdoWFhwLTNOcWQ1UVE4X2d0WjZWUHhvME1sWVoxV0RCZjMwa2tNVEtZcw?oc=5",
+    "published": "2026-12-25T16:11+08:00"
    },
    {
-    "title": "俄罗斯2026年油气收入降至六年低点",
-    "summary": "受炼油补贴及市场环境影响，俄罗斯油气财政收入创下六年新低。",
+    "title": "俄乌葵花籽贸易格局重塑",
+    "summary": "俄罗斯粕类出口增加，乌克兰葵花籽涌入欧盟市场，显示地缘冲突下农产品贸易流向发生结构性改变。",
     "category": "地缘与能源",
     "direction": "中性",
     "importance": 3,
-    "source": "GN-地缘与能源",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9PaEthTHNPMmxzc3owWlIyd3dyM1NOc2F3a3A0enBLX1lqc283dTNkeTF1eXZaU1cxNlo4MENtZHpFa1RGWnk0YWluaGRhMml3WVMxeGdzVEJLUk5UNzQ3NXJ0NlZKZWtzc0ZLR0RZQV9FRlFoSUE?oc=5",
-    "published": "2026-12-25T02:19+08:00"
+    "source": "金十期货",
+    "url": "https://qihuo.jin10.com/",
+    "published": "2026-12-25T21:16+08:00"
+   },
+   {
+    "title": "特朗普政府支付千亿关税退款",
+    "summary": "特朗普政府已累计支付1000亿美元的关税退款。",
+    "category": "财政与政治",
+    "direction": "中性",
+    "importance": 3,
+    "source": "GN-关税与贸易",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaC1NcXQtTU1pa0V3QTQ3eW9CMThMVUVWXzBVLUpkTlNCekpxQkxiQi1XZzI0X1VzZ2hNdXRjUzF5MVlzcm9zcnJRb3pRanp1TGJ1Mm02T0NDWXU0MXI1R3JmNHNKb3lnOWx2R0dpQjR2Rk9aNGowb0NNcXRpVWdQRmVoN1pndGhaLUxXc3d5d2R6RVlhVHlNbHd6c1RnZUdUNFp5YUl3OGF4VURrTjg00gG0AUFVX3lxTE5IUDFROHpDMGhZM1pRelFZelItOFlhYTk4ZlpZaVpwWjBuYUZoN2l4MFM2bjRFMDBjMEtyNXFsSF93eFBzcU43TW16XzNacEh1b0Vja0xRZkp5LTFMaE4wUUlfd1o4RUNsNkN0aWVtb1hQTHZELUtvR2N0QVROTjN2dF9JZW9QUVl6NzNTRVJFSDRKYy15WHRUMGxDNWNabzFvZGFSNlhHcnBtWlN3TnloUFZlbQ?oc=5",
+    "published": "2026-12-25T21:19+08:00"
+   },
+   {
+    "title": "日本内阁批准增长战略，重启LNG运输船建造",
+    "summary": "日本政府计划到2037财年撬动6000亿日元公私资金，以重启国内液化天然气运输船建造业务。",
+    "category": "财政与政治",
+    "direction": "利多",
+    "importance": 3,
+    "source": "财联社电报",
+    "url": "https://api3.cls.cn/share/article/2573366?os=web&sv=8.4.6&app=CailianpressWeb",
+    "published": "2026-12-26T04:00+08:00"
    }
   ],
   "meta": {
-   "weekend": false,
-   "window_start": "2026-12-24T16:00+08:00",
-   "window_end": "2026-12-25T10:31+08:00",
-   "raw_count": 802,
-   "dedup_count": 681,
+   "weekend": true,
+   "window_start": "2026-12-25T16:00+08:00",
+   "window_end": "2026-12-26T10:18+08:00",
+   "raw_count": 427,
+   "dedup_count": 376,
    "failures": [
-    "华尔街见闻: ConnectionError: HTTPSConnectionPool(host='api-one.wallstcn.com', port=443): Max retries exceeded"
+    "华尔街见闻: ConnectionError: HTTPSConnectionPool(host='api-one.wallstcn.com', port=443): Max retries exceeded",
+    "Mysteel有色: ConnectTimeout: HTTPSConnectionPool(host='youse.mysteel.com', port=443): Max retries exceeded wi"
    ],
    "llm_cost_usd": 0.0,
    "llm_model": "gemini-3.1-flash-lite"
@@ -2110,30 +2090,30 @@
   "varieties": {
    "铜": {
     "inventory": {
-     "date": "2026-12-24",
+     "date": "2026-12-25",
      "stock": 8519,
-     "change": -729.0,
-     "change_5d": -14252,
+     "change": 0.0,
+     "change_5d": -4887,
      "source": "东财/上期所交易所库存"
     },
     "quote": null
    },
    "铝": {
     "inventory": {
-     "date": "2026-12-24",
+     "date": "2026-12-25",
      "stock": 24650,
-     "change": -24.0,
-     "change_5d": -4298,
+     "change": 0.0,
+     "change_5d": -1974,
      "source": "东财/上期所交易所库存"
     },
     "quote": null
    },
    "氧化铝": {
     "inventory": {
-     "date": "2026-12-24",
+     "date": "2026-12-25",
      "stock": 150598,
-     "change": -2413.0,
-     "change_5d": -41735,
+     "change": 0.0,
+     "change_5d": -4517,
      "source": "东财/上期所交易所库存"
     },
     "quote": null
@@ -2148,34 +2128,26 @@
   ]
  },
  "narration": {
-  "tone": "宏观滞胀预期升温，铜价受供给扰动走强",
-  "macro": "市场正处于通胀顽固与增长放缓的矛盾博弈中。一方面，通胀触及三年高点引发了对美联储进一步加息的辩论，高盛预期紧缩周期将在1月终结；另一方面，亚特兰大联储将四季度GDP预期下调至1%下方，显示经济动能显著衰减。这种“滞胀”特征在资产定价中表现为：尽管经济预期走弱，但铜价因英美资源Los Bronces铜矿停产带来的供给担忧而大幅上涨。中美贸易休战协议的延长为市场提供了短期情绪支撑，但整体宏观环境在加息压力与增长失速之间摇摆，资金在避险与博弈供给冲击之间切换。",
-  "indices": "美股全线收涨，道指领跑，VIX指数显著回落，显示市场情绪偏向乐观，并未因经济增长放缓预期而出现恐慌性抛售。",
-  "rates_fx": "美债收益率曲线趋平，美元指数走弱，人民币汇率反弹，与美股上涨形成联动，显示市场对紧缩预期已有所消化。",
-  "sectors": "通信服务与房地产领涨，半导体板块逆势收跌，显示资金在防御性板块与成长性板块之间进行结构性调仓。",
-  "movers": "MicroStrategy因市场对加密资产偏好回升领涨，Tapestry与Las Vegas Sands等消费相关个股表现强劲。半导体板块整体承压，Teradyne与Marvell等个股跌幅居前，反映出市场对AI硬件供应链短期估值过高的修正压力。",
-  "commodities": "铜价受矿端停产消息驱动大涨，黄金白银同步走强，能源板块则因需求担忧及俄罗斯油气收入下滑表现疲软。"
+  "tone": "央行宽松预期提振，半导体板块回调",
+  "macro": "昨夜市场呈现出明显的政策驱动特征。央行四季度会议明确维持宽松基调，并对债市波动定性为非理性交易，这一表态显著缓解了流动性担忧，推动美股普涨。然而，宏观层面的压力依然存在：东京核心CPI升至3.1%，强化了日本央行加息预期，叠加日本央行设定的购债规模限制，日元资产波动加剧。此外，地缘政治引发的能源供应担忧在菲律宾宣布能源紧急状态后升温，尽管油价因需求担忧走弱，但铜价受宽松预期支撑表现强劲。美国三季度GDP终值虽维持不变，但消费支出下调，显示增长动能存在隐忧。关税政策方面，特朗普政府对炼钢用煤征收高额关税，以及对加拿大关税的威胁，持续压制工业原材料板块的风险偏好，导致矿业股表现分化。",
+  "indices": "标普、道指与纳指齐涨，VIX指数大幅回落至14.82，显示市场避险情绪显著降温。罗素2000涨幅相对较小，反映出大盘股在宽松预期下表现更优。",
+  "rates_fx": "美债10年期收益率持平，5年期小幅下行。美元指数走弱，美元兑人民币汇率回落，宽松预期与汇率走势自洽，支撑了风险资产表现。",
+  "sectors": "通信服务、房地产与金融板块领涨，显示资金流向对利率敏感的行业。半导体板块逆势下跌，呈现明显的行业性抛售特征。",
+  "movers": "Strategy Inc大涨7.31%，反映出市场对特定成长型资产的追捧。半导体板块内部跌幅显著，Teradyne与Marvell分别下跌2.67%和2.41%，与行业整体回调趋势一致，显示资金正在从前期高估值的AI硬件领域撤出。",
+  "commodities": "铜价受宽松预期提振大涨，黄金白银同步走高。原油及天然气因需求担忧及供应预期调整出现显著回调。"
  },
  "commentary": {
-  "铜": {
-   "tone": "矿端扰动加剧，铜价反弹修复",
-   "market": "COMEX铜收报12,155.19美元/吨，单日上涨1.89%，成交量显著放大。受宏观情绪回暖影响，标普500指数上涨0.71%，VIX恐慌指数回落5.48%，美元指数下跌0.29%。尽管外盘铜价走强，但隔夜美股铜矿板块表现疲软，自由港、南方铜业、泰克资源等均录得小幅下跌，显示矿端供应担忧与资本市场定价存在一定背离。",
-   "supply": "Los Bronces矿山停产延长15个工作日，预计影响约1.33万吨铜精矿及0.18万吨阴极铜产量。此外，CSPT连续第八个季度未能形成2027年一季度加工费指导价，反映出铜精矿供应持续短缺及现货加工费处于深度负值的严峻现状。智利矿山停产与供应紧张预期共同支撑铜价。",
-   "demand": "消息面无新增需求侧信息。",
-   "inventory": "上期所交易所库存8,519吨（单日-729，五日-14,252），库存延续去化趋势。LME铜库存最新报351,200吨（单日+1,400），注册仓单325,300吨，注销仓单25,900吨。上期所库存单日与五日变动方向一致，显示国内现货端去库压力持续释放。",
-   "conclusion": "当前主导矛盾在于矿端供应扰动加剧与加工费持续低迷带来的成本支撑。若LME库存出现持续性累库，或上期所库存五日变动由减转增，则当前供应驱动的上涨逻辑将面临证伪。"
-  },
   "铝": {
-   "tone": "LME干预缓解挤仓，供应扰动支撑成本",
-   "market": "LME再次干预铝市场，将铝隔夜升水上限及空头延期交割费率均减半至0.25%，旨在缓解市场挤仓压力。宏观层面，标普500上涨0.71%，VIX恐慌指数下跌5.48%，美元指数下跌0.29%，整体风险偏好回暖。",
-   "supply": "11月我国铝土矿进口1710万吨，环比下降13.2%，其中几内亚进口量环比下降19.4%，供应端波动引发对原料成本及稳定性的担忧。此外，Vedanta Aluminium批准340亿卢比回购计划，以支持原铝生产能力扩张与运营。2026年前10个月，俄罗斯为我国未锻轧铝主要进口来源国，进口量为194万吨。",
-   "demand": "消息面无新增需求侧信息。",
-   "inventory": "上期所铝库存24,650吨（单日-24，五日-4,298），氧化铝库存150,598吨（单日-2,413，五日-41,735），交易所库存延续去化趋势。国内主要市场电解铝社会库存为40万吨，较12月21日增加0.6万吨，增量集中在巩义和上海地区，社会库存与交易所库存变动方向背离。",
-   "conclusion": "LME干预措施有效压制了近端挤仓风险，但铝土矿进口下滑带来的成本支撑依然存在。当前主导矛盾为供应端扰动与库存结构性分化的博弈。若社会库存转为持续去化，铝价将重回上涨趋势；若社会库存累库幅度扩大，则近端支撑将显著减弱。"
+   "tone": "供应扰动持续，需求预期偏弱",
+   "market": "隔夜美股标普500上涨0.71%，VIX恐慌指数下跌5.48%，美元指数下跌0.29%。宏观情绪回暖，但铝市现货端表现平淡，日本买家在长协谈判中寻求大幅降低铝升水，显示出海外终端需求疲软的压力，市场对高价铝的接受度有所下降。",
+   "supply": "IAI数据显示，2026年1-11月全球原铝产量同比下降0.81%至6716.1万吨。其中，GCC地区受地缘冲突导致设施中断影响，前11月产量减少约170.6万吨，降幅达30.26%，预计2027年一季度才能恢复满产，供应端扰动仍是支撑价格的核心因素。",
+   "demand": "消息面无新增需求侧信息，日本买家寻求降低铝升水的动作反映了当前海外制造业需求疲软的现状，市场对后续消费复苏的预期仍显谨慎。",
+   "inventory": "上期所铝库存 24,650 吨（单日 0，五日 -1,974），氧化铝交易所库存 150,598 吨（单日 0，五日 -4,517）。铝与氧化铝库存均呈现五日连续去化趋势，尽管单日变动持平，但整体库存水平处于低位，对价格形成底部支撑。",
+   "conclusion": "全球原铝供应受地缘冲突扰动，库存持续去化为铝价提供支撑，但海外需求疲软限制了上行空间。若后续库存出现持续累积，则供应端扰动带来的溢价将面临修正。"
   }
  },
  "meta": {
-  "generated_at": "2026-12-25T10:34:26+08:00",
+  "generated_at": "2026-12-26T10:23:28+08:00",
   "cost_usd": 0
  }
 }
